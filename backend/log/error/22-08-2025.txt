@@ -1,0 +1,281 @@
+
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 01:20 PM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=null&start_price=null&end_price=null&price_type=Hourly&sort_type=newest&job_type=bid_submitted&search=null
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"null","start_price":"null","end_price":"null","price_type":"Hourly","sort_type":"newest","job_type":"bid_submitted","search":"null"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmIxY2VlMWQ3Zjk0OGE3YTAzNjZhOCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3NTU4NDkzNDcsImV4cCI6MTc4NzQwNjk0NywiaXNzIjoibm9vbm1hciJ9.klGADFxDCiBItIh6dBc7za1S6vGrAlFwZZbjTMP6K0s
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:18 PM
+    
+    ----------------------------
+      URL = /category-for-filter?language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"en"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmIxY2VlMWQ3Zjk0OGE3YTAzNjZhOCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3NTU4NDkzNDcsImV4cCI6MTc4NzQwNjk0NywiaXNzIjoibm9vbm1hciJ9.klGADFxDCiBItIh6dBc7za1S6vGrAlFwZZbjTMP6K0s
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:18 PM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=null&end_price=null&price_type=Hourly&expierence_type=undefined&sort_type=newest&job_type=bid_submitted&search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"null","end_price":"null","price_type":"Hourly","expierence_type":"undefined","sort_type":"newest","job_type":"bid_submitted","search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmIxY2VlMWQ3Zjk0OGE3YTAzNjZhOCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3NTU4NDkzNDcsImV4cCI6MTc4NzQwNjk0NywiaXNzIjoibm9vbm1hciJ9.klGADFxDCiBItIh6dBc7za1S6vGrAlFwZZbjTMP6K0s
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:18 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmIxY2VlMWQ3Zjk0OGE3YTAzNjZhOCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3NTU4NDkzNDcsImV4cCI6MTc4NzQwNjk0NywiaXNzIjoibm9vbm1hciJ9.klGADFxDCiBItIh6dBc7za1S6vGrAlFwZZbjTMP6K0s
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:18 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 02:19 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 02:20 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 02:22 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 02:36 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 02:48 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 68a835e2799c09be0ec9d447
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTgzNWUyNzk5YzA5YmUwZWM5ZDQ0NyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NTU4NTQ2MzMsImV4cCI6MTc4NzQxMjIzMywiaXNzIjoibm9vbm1hciJ9.mKnid-sHnlPVf1YsDX294VgEzLK3BrJTP8UAj-klPwU
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTgzNWUyNzk5YzA5YmUwZWM5ZDQ0NyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NTU4NTQ2MzMsImV4cCI6MTc4NzQxMjIzMywiaXNzIjoibm9vbm1hciJ9.mKnid-sHnlPVf1YsDX294VgEzLK3BrJTP8UAj-klPwU
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:120:9)
+      Message = Login again to perform actions.
+      Time = 03:14 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 68a83cda4d44a5b24b3a0ed4
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTgzY2RhNGQ0NGE1YjI0YjNhMGVkNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NTU4NTYxNjIsImV4cCI6MTc4NzQxMzc2MiwiaXNzIjoibm9vbm1hciJ9.bApIhfI_V5choPoZpcFhsqoWWPPm5JFfR35FxTGvfu0
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTgzY2RhNGQ0NGE1YjI0YjNhMGVkNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NTU4NTYxNjIsImV4cCI6MTc4NzQxMzc2MiwiaXNzIjoibm9vbm1hciJ9.bApIhfI_V5choPoZpcFhsqoWWPPm5JFfR35FxTGvfu0
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:120:9)
+      Message = Login again to perform actions.
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 04:22 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 04:53 PM
+    
+    ----------------------------
+      URL = /resend-otp
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"68a84bd1abaef20040094bb9","type":"contactVerify","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.resendOtp (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2441:7)
+      Message = Something went wrong #a
+      Time = 04:57 PM
+    
+    ----------------------------
+      URL = /resend-otp
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"68a84bd1abaef20040094bb9","type":"contactVerify","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.resendOtp (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2441:7)
+      Message = Something went wrong #a
+      Time = 04:58 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 05:03 PM
+    
+    ----------------------------
+      URL = /resend-otp
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"68a84bd1abaef20040094bb9","type":"contactVerify","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.resendOtp (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2434:7)
+      Message = Something went wrong #a
+      Time = 05:04 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 05:04 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 05:23 PM
+    

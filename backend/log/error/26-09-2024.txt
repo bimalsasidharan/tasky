@@ -1,0 +1,43 @@
+
+    ----------------------------
+      URL = /transaction/get-one/66f3ad8ce4cd9418144e2a5c
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66f3ad8ce4cd9418144e2a5c"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:27 AM
+    
+    ----------------------------
+      URL = /transaction/get-one/66f3ad8ce4cd9418144e2a5c
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66f3ad8ce4cd9418144e2a5c"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:27 AM
+    
+    ----------------------------
+      URL = /provider/dashboard-details?month=9&year=2024
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"month":"9","year":"2024"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:54 AM
+    

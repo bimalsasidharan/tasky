@@ -1,0 +1,29 @@
+
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQxMDY3NzQ3fQ.2QtmYe7CZpBMSulodoT7K2AcTL1gQ7HbBrDj-PlxBVQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:52 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQxMDY3NzQ3fQ.2QtmYe7CZpBMSulodoT7K2AcTL1gQ7HbBrDj-PlxBVQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:52 PM
+    

@@ -1,0 +1,85 @@
+
+    ----------------------------
+      URL = /provider/get-single/bid-insight?page=1&limit=8
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:32 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaXNBZG1pbiI6ZmFsc2UsInJvbGUiOiJjdXN0b21lciIsImlhdCI6MTczNDY5MDc2NywiZXhwIjoxNzY2MjQ4MzY3LCJpc3MiOiJzaW5nbGV2ZW5kb3IifQ.cKoHXDgEZXxT550Np--gFIRe0QaXqXVSjt5VAelM5fE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:17 PM
+    
+    ----------------------------
+      URL = /provider/dashboard-details?key=weekly&startOfdate=2024-12-20&endOfDate=2024-12-20
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-12-20","endOfDate":"2024-12-20"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaXNBZG1pbiI6ZmFsc2UsInJvbGUiOiJjdXN0b21lciIsImlhdCI6MTczNDY5MDc2NywiZXhwIjoxNzY2MjQ4MzY3LCJpc3MiOiJzaW5nbGV2ZW5kb3IifQ.cKoHXDgEZXxT550Np--gFIRe0QaXqXVSjt5VAelM5fE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:17 PM
+    
+    ----------------------------
+      URL = /provider/dashboard-graph-details?key=weekly&startOfdate=2024-12-20&endOfDate=2024-12-20
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-12-20","endOfDate":"2024-12-20"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaXNBZG1pbiI6ZmFsc2UsInJvbGUiOiJjdXN0b21lciIsImlhdCI6MTczNDY5MDc2NywiZXhwIjoxNzY2MjQ4MzY3LCJpc3MiOiJzaW5nbGV2ZW5kb3IifQ.cKoHXDgEZXxT550Np--gFIRe0QaXqXVSjt5VAelM5fE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:17 PM
+    
+    ----------------------------
+      URL = /provider/dashboard-details?key=weekly&startOfdate=2024-12-20&endOfDate=2024-12-20
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-12-20","endOfDate":"2024-12-20"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 04:18 PM
+    
+    ----------------------------
+      URL = /provider/dashboard-graph-details?key=weekly&startOfdate=2024-12-20&endOfDate=2024-12-20
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-12-20","endOfDate":"2024-12-20"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 04:18 PM
+    

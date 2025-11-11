@@ -1,0 +1,99 @@
+
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjYsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiYWdlbnQiLCJpYXQiOjE3MzYzNDAyNDUsImV4cCI6MTczNjQyNjY0NX0.yZA358bMD-MewhgghVsdFv2ZHM1XXe01oc90Y59bj3g
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 11:13 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjYsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiYWdlbnQiLCJpYXQiOjE3MzYzNDAyNDUsImV4cCI6MTczNjQyNjY0NX0.yZA358bMD-MewhgghVsdFv2ZHM1XXe01oc90Y59bj3g
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 11:13 AM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rolines","firstName":"Shami","email":"test1012@yopmail.com","contact":"1523698741","countryCode":"1","businessName":"IT solutions","businessemail":"test1012@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"jaipur","city":"Jaipur","postalcode":"302029","country":"India","description":"Airport Road, Sanganer, Jaipur, Rajasthan, India","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"1523697410","contactPersonCountrycode":"1","password":"Task@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:256:9)
+      Message = Could not create user.
+      Time = 04:49 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rolines","firstName":"Shami","email":"test1012@yopmail.com","contact":"1523698741","countryCode":"1","businessName":"IT solutions","businessemail":"test1012@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"jaipur","city":"Jaipur","postalcode":"302029","country":"India","description":"Airport Road, Sanganer, Jaipur, Rajasthan, India","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"1523697410","contactPersonCountrycode":"1","password":"Task@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:256:9)
+      Message = Could not create user.
+      Time = 04:49 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rolines","firstName":"Shami","email":"test1012@yopmail.com","contact":"1523698741","countryCode":"1","businessName":"IT solutions","businessemail":"test1012@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"jaipur","city":"Jaipur","postalcode":"302029","country":"India","description":"Airport Road, Sanganer, Jaipur, Rajasthan, India","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"1523697410","contactPersonCountrycode":"1","password":"Task@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:256:9)
+      Message = Could not create user.
+      Time = 04:51 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rolines","firstName":"Shami","email":"test1012@yopmail.com","contact":"1523698741","countryCode":"1","businessName":"IT solutions","businessemail":"test1012@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"jaipur","city":"Jaipur","postalcode":"302029","country":"India","description":"Airport Road, Sanganer, Jaipur, Rajasthan, India","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"1523697410","contactPersonCountrycode":"1","password":"Task@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:257:9)
+      Message = Could not create user.
+      Time = 04:51 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rolines","firstName":"Shami","email":"test1012@yopmail.com","contact":"1523698741","countryCode":"1","businessName":"IT solutions","businessemail":"test1012@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"jaipur","city":"Jaipur","postalcode":"302029","country":"India","description":"Airport Road, Sanganer, Jaipur, Rajasthan, India","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"1523697410","contactPersonCountrycode":"1","password":"Task@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDY1NTA4OSwiZXhwIjoxNzcyMjEyNjg5LCJpc3MiOiJub29ubWFyIn0.hfxGxqNopEGJVgRb2SEyi62jhr8aHHk9ZkI3netjkEI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:258:9)
+      Message = Could not create user.
+      Time = 04:54 PM
+    

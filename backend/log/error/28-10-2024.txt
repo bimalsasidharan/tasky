@@ -1,0 +1,253 @@
+
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Mjc1LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MiwiaWF0IjoxNzI5NzYwMTM0fQ.qoTjUlzUJACPV_1tIMWgpYwzBSFqQREUQ8fsDpOwIdo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:58 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Mjc1LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MiwiaWF0IjoxNzI5NzYwMTM0fQ.qoTjUlzUJACPV_1tIMWgpYwzBSFqQREUQ8fsDpOwIdo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:58 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=10&sortBy=createdAt&order=desc&subject=&name=Request%20For%20Payment%20Fund%20Mail%20To%20Customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"10","sortBy":"createdAt","order":"desc","subject":"","name":"Request For Payment Fund Mail To Customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 11:02 AM
+    
+    ----------------------------
+      URL = /get-all-transaction?page=1&limit=8&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:25 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:43 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:43 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:43 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjFiZWQ3YWU4OWZjOGEyYzk2MzFkNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjkxNDU3NjYsImV4cCI6MTc2MDcwMzM2NiwiaXNzIjoibm9vbm1hciJ9.jEwu2NopGlZ5Oqqm51hc1CsLXB2_hks8pXgwRJgJqAo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=10&sortBy
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"10","sortBy":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/faq.js:105:7)
+      Message = Could not fetch faqs.
+      Time = 02:23 PM
+    

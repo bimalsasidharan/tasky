@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /card/add
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"stripe_token":"tok_1RJARO2M02ZyNA6jFmXu7zaw"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    

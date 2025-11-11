@@ -1,0 +1,57 @@
+
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rrolines","firstName":"jhon","email":"test10@yopmail.com","contact":"1523689755","countryCode":"1","businessName":"my bussiness","businessemail":"suraj@yobmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"ajmer","city":"Jaipur","postalcode":"302029","country":"India","description":"sfafsdf","longitude":"75.8060124","latitude":"26.8283472","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"18563214790","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0NTU2Njc4MCwiZXhwIjoxNzc3MTI0MzgwLCJpc3MiOiJub29ubWFyIn0.j1PU9-oSe-Ct6gtS2KWPK_PvgejSnADoT03sP8Y_MsE
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0NTU2Njc4MCwiZXhwIjoxNzc3MTI0MzgwLCJpc3MiOiJub29ubWFyIn0.j1PU9-oSe-Ct6gtS2KWPK_PvgejSnADoT03sP8Y_MsE
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:7)
+      Message = User email already exits.
+      Time = 01:16 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rrolines","firstName":"jhon","email":"test10@yopmail.com","contact":"1523689755","countryCode":"1","businessName":"my bussiness","businessemail":"sura52@yobmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"ajmer","city":"Jaipur","postalcode":"302029","country":"India","description":"sfafsdf","longitude":"75.8060124","latitude":"26.8283472","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"18563214790","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0NTU2Njc4MCwiZXhwIjoxNzc3MTI0MzgwLCJpc3MiOiJub29ubWFyIn0.j1PU9-oSe-Ct6gtS2KWPK_PvgejSnADoT03sP8Y_MsE
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0NTU2Njc4MCwiZXhwIjoxNzc3MTI0MzgwLCJpc3MiOiJub29ubWFyIn0.j1PU9-oSe-Ct6gtS2KWPK_PvgejSnADoT03sP8Y_MsE
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:7)
+      Message = User email already exits.
+      Time = 01:16 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"rrolines","firstName":"jhon","email":"test1012@yopmail.com","contact":"1523689755","countryCode":"1","businessName":"my bussiness","businessemail":"sura52@yobmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"ajmer","city":"Jaipur","postalcode":"302029","country":"India","description":"sfafsdf","longitude":"75.8060124","latitude":"26.8283472","contactPersonName":"sdfsdf","contactPersonPhoneNumber":"18563214790","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0NTU2Njc4MCwiZXhwIjoxNzc3MTI0MzgwLCJpc3MiOiJub29ubWFyIn0.j1PU9-oSe-Ct6gtS2KWPK_PvgejSnADoT03sP8Y_MsE
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0NTU2Njc4MCwiZXhwIjoxNzc3MTI0MzgwLCJpc3MiOiJub29ubWFyIn0.j1PU9-oSe-Ct6gtS2KWPK_PvgejSnADoT03sP8Y_MsE
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:7)
+      Message = User email already exits.
+      Time = 01:16 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjkwLCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQ0ODkzNDIyfQ.LGWGVmhubk0W7fsROBK-FtkVgE2QgTO_nra7hSRSGnY
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:13 PM
+    

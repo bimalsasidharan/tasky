@@ -1,0 +1,323 @@
+
+    ----------------------------
+      URL = /get-all/notification
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YWIyY2VkMjYzZmZhZjcwOTE4ZjMxNiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjM0NDAzNTMsImV4cCI6MTc1NDk5Nzk1MywiaXNzIjoibm9vbm1hciJ9.n4h_AQDDEeG1BtUBylKPN8DGR2qUTwijmC13dmbCLqg
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:85:7)
+      Message = Not authenticated, Login again to perform actions.
+      Time = 11:13 AM
+    
+    ----------------------------
+      URL = /get-all/notification
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2YjBhMTRiZWI1NzJmYjZiOTI4MjNjZiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjM0NDA0MTIsImV4cCI6MTc1NDk5ODAxMiwiaXNzIjoibm9vbm1hciJ9.Z2WF7LAvQ5Uv2xZMGw2xGv32g6zb5vzVUoMlsKeL_mI
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:85:7)
+      Message = Not authenticated, Login again to perform actions.
+      Time = 11:13 AM
+    
+    ----------------------------
+      URL = /get-all/notification
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:48:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:15 AM
+    
+    ----------------------------
+      URL = /get-all/notification
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:48:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:16 AM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 11:28 AM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=name
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {"provider_id":"668e2d15388298de5538f215","job_id":"66ab81ef350a8fbf58c1c70a","rating":1.5,"reviews":"very bad  fg h service "}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":"name"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2OGUyZDE1Mzg4Mjk4ZGU1NTM4ZjIxNSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjI4NjA0MzMsImV4cCI6MTc1NDQxODAzMywiaXNzIjoibm9vbm1hciJ9.pMWG6hcIfYAIZj3bTrphF8O06R8WKccf_B3I2fyYeT8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:85:7)
+      Message = Not authenticated, Login again to perform actions.
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /get-all/notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2OGU2NWJiZGQ3MjY1YWYyNWU5ZWFlYyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjM0NDI1NzYsImV4cCI6MTc1NTAwMDE3NiwiaXNzIjoibm9vbm1hciJ9.ly8MP9eKMx0KIe8CuMwB7TvXgb_E1e2E3Kd4w5JJYTI
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:85:7)
+      Message = Not authenticated, Login again to perform actions.
+      Time = 11:33 AM
+    
+    ----------------------------
+      URL = /get-all/notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2OGU2NWJiZGQ3MjY1YWYyNWU5ZWFlYyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjM0NDI1NzYsImV4cCI6MTc1NTAwMDE3NiwiaXNzIjoibm9vbm1hciJ9.ly8MP9eKMx0KIe8CuMwB7TvXgb_E1e2E3Kd4w5JJYTI
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:85:7)
+      Message = Not authenticated, Login again to perform actions.
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get-all/notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2OGU2NWJiZGQ3MjY1YWYyNWU5ZWFlYyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjM0NDI1NzYsImV4cCI6MTc1NTAwMDE3NiwiaXNzIjoibm9vbm1hciJ9.ly8MP9eKMx0KIe8CuMwB7TvXgb_E1e2E3Kd4w5JJYTI
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:85:7)
+      Message = Not authenticated, Login again to perform actions.
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&name=sdf&description=sdf
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","name":"sdf","description":"sdf"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzQ0NjI0NCwiZXhwIjoxNzU1MDAzODQ0LCJpc3MiOiJub29ubWFyIn0.T9DbgkmQKNONYRT5PbKP_Jhvj7bUdxz-DoP0I-10_HQ
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzQ0NjI0NCwiZXhwIjoxNzU1MDAzODQ0LCJpc3MiOiJub29ubWFyIn0.T9DbgkmQKNONYRT5PbKP_Jhvj7bUdxz-DoP0I-10_HQ
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:34 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&name=sdf&description=sdf
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","name":"sdf","description":"sdf"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:35 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&username=&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","username":"","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:36 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&username=&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","username":"","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:37 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&username=&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","username":"","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:38 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&username=&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","username":"","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:38 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&username=&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","username":"","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:38 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=s&username=&description=,nvbb
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"s","username":"","description":",nvbb"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:38 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=dgf&username=&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"dgf","username":"","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:39 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&username=&description=sdfsdf
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","username":"","description":"sdfsdf"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:42 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&username=hero&description=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","username":"hero","description":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:45 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=dfds&username=dfgh&description=hgfh
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"dfds","username":"dfgh","description":"hgfh"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzQ0NjkzNSwiZXhwIjoxNzU1MDA0NTM1LCJpc3MiOiJub29ubWFyIn0.-RtQ-5vC0lEJ0dgffZRZX4dkFU9fACiddmLvgIP_50w
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzQ0NjkzNSwiZXhwIjoxNzU1MDA0NTM1LCJpc3MiOiJub29ubWFyIn0.-RtQ-5vC0lEJ0dgffZRZX4dkFU9fACiddmLvgIP_50w
+      AT = Could not fetch notifications
+      Message = An error occurred while fetching notifications
+      Time = 12:45 PM
+    
+    ----------------------------
+      URL = /get-all/notification?page=&limit=&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"","limit":"","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 12:59 PM
+    
+    ----------------------------
+      URL = /get-all/notification?page=1&limit=8&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 01:11 PM
+    

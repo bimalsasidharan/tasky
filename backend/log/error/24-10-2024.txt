@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /get-all-earnings?page=1&limit=8&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 05:29 PM
+    

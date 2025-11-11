@@ -1,0 +1,155 @@
+
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Hourly&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Hourly","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Hourly&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Hourly","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Fixed&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Fixed","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Hourly&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Hourly","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Fixed&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Fixed","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Hourly&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Hourly","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Fixed&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Fixed","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:11 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Hourly&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Hourly","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:12 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Fixed&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Fixed","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:12 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Hourly&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Hourly","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:12 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=&start_price=&end_price=&price_type=Fixed&sort_type=low&job_type=new_job
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"","start_price":"","end_price":"","price_type":"Fixed","sort_type":"low","job_type":"new_job"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:12 AM
+    

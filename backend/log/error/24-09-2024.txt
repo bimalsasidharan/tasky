@@ -1,0 +1,29 @@
+
+    ----------------------------
+      URL = /get?limit=8&page=1&language=en&job_status=in_process
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","job_status":"in_process"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /amount-funded
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"type":"Accept_Payment","job_id":"66f2949c54d7644989dfd9c5","job_payment_type":"addtitional_task ","task_id":"66f2958554d7644989dfdb11"}
+      Query = {}
+      Params = {}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWU4YTQyZjFjOWNiNjYzZWU1OTY0ZiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjcxNzM3NDYsImV4cCI6MTc1ODczMTM0NiwiaXNzIjoibm9vbm1hciJ9.ke6OuqwyaSDVnNbOnJB660JETYoTdlrn88am1IYLK8c
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:27:7)
+      Message = Request Failed!
+      Time = 06:09 PM
+    

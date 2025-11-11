@@ -1,0 +1,701 @@
+import React, { useState, useEffect } from "react";
+import { useForm } from "react-hook-form";
+import { useSelector } from "react-redux";
+import Moment from "moment";
+import Swal from "sweetalert2";
+import withReactContent from "sweetalert2-react-content";
+import { Link } from "react-router-dom";
+import { toast } from "react-toastify";
+
+import useRequest from "../../hooks/useRequest";
+import Pagination from "../Pagination/Pagination";
+import Breadcrumb from "../Breadcrumb/Breadcrumb";
+import Table from "../Table/Table";
+import { SearchInput, SearchSubmitButton } from "../Form/Form";
+import { addOneToDate } from "../../util/fn";
+import { MdOutlineImageNotSupported } from "react-icons/md";
+import { API } from "../../constant/api";
+
+const apiName = "user";
+const titleSingular = "Company";
+const titlePlural = "Customers";
+
+const OBJ_TABLE = {
+  "profile image": "profilePic",
+  "first name": "firstName",
+  "last name": "lastName",
+  email: "email",
+  "phone number": "contact",
+  "registered on": "createdAt",
+  status: "isActive",
+  "verified": "isContactVerified"
+};
+
+const searchQueryHandler = (
+  page,
+  per_page,
+  sortBy,
+  order,
+  isActive = "",
+  phonenumber = "",
+  email = "",
+  firstName = "",
+  lastName = "",
+  contact = "",
+  dateFrom = "1970-01-01",
+  dateTo
+) => {
+  if (sortBy.length > 0) {
+    if (sortBy == "registered on") {
+      sortBy = "createdAt";
+    } else if (sortBy === "phone number") {
+      sortBy = "contact";
+    } else if (sortBy === "status") {
+      sortBy = "isActive";
+    } else if (sortBy === "first name") {
+      sortBy = "firstName";
+    } else if (sortBy === "last name") {
+      sortBy = "lastName";
+    }
+  } else {
+    sortBy = "createdAt";
+  }
+  order = order.length > 0 ? order : "desc";
+
+  dateFrom = dateFrom ? dateFrom : "1970-01-01";
+
+  dateTo = dateTo ? addOneToDate(new Date(dateTo)) : addOneToDate(new Date());
+
+  return `${apiName}/all?page=${page}&sortBy=${sortBy}&order=${order}&contact=${phonenumber}&isActive=${isActive}&firstName=${firstName}&lastName=${lastName}&email=${email}&dateFrom=${dateFrom}&dateTo=${dateTo}&role=customer&per_page=${per_page}`;
+};
+
+const exportQueryHandler = (
+  sortBy,
+  order,
+  isActive = "",
+  phonenumber = "",
+  email = "",
+  firstName = "",
+  lastName = "",
+  dateFrom = "1970-01-01",
+  dateTo
+) => {
+  if (sortBy.length > 0) {
+    if (sortBy == "registered on") {
+      sortBy = "createdAt";
+    } else if (sortBy === "phone number") {
+      sortBy = "contact";
+    } else if (sortBy === "status") {
+      sortBy = "isActive";
+    } else if (sortBy === "first name") {
+      sortBy = "firstName";
+    } else if (sortBy === "last name") {
+      sortBy = "lastName";
+    }
+  } else {
+    sortBy = "createdAt";
+  }
+  order = order.length > 0 ? order : "desc";
+
+  dateFrom = dateFrom ? dateFrom : "1970-01-01";
+
+  dateTo = dateTo ? addOneToDate(new Date(dateTo)) : addOneToDate(new Date());
+
+  return `admin/all/user/exports?sortBy=${sortBy}&order=${order}&contact=${phonenumber}&isActive=${isActive}&firstName=${firstName}&lastName=${lastName}&email=${email}&dateFrom=${dateFrom}&dateTo=${dateTo}&role=customer`;
+};
+
+const ViewAll = () => {
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+    resetField,
+    getValues,
+    clearErrors,
+    setError,
+  } = useForm();
+
+  const MySwal = withReactContent(Swal);
+
+  const { records_per_page } = useSelector((state) => state.setting);
+  const { roleId, permission } = useSelector((state) => state.auth);
+
+  const [dataList, setDataList] = useState([]);
+  const [page, setPage] = useState(1);
+  const [totalDocuments, setTotalDocuments] = useState(10);
+  const [perPage, setPerPage] = useState(10);
+  const [search, setSearch] = useState({
+    name: "",
+    email: "",
+    phonenumber: "",
+    isActive: "",
+  });
+  const [currentSort, setCurrentSort] = useState({
+    sortBy: "registered on",
+    order: "desc",
+  });
+
+  const { request, response } = useRequest();
+  const { request: requestChangeStatus, response: responseChangeStatus } =
+    useRequest();
+  const { request: requestSendCreds, response: responseSendCreds } =
+    useRequest();
+  const { request: requestDelete, response: responseDelete } = useRequest();
+
+  useEffect(() => {
+    if (records_per_page) {
+      setPerPage(records_per_page);
+      request(
+        "GET",
+        searchQueryHandler(
+          1,
+          records_per_page,
+          currentSort.sortBy,
+          currentSort.order
+        )
+      );
+    }
+    document.title = `${titlePlural} - Tasky`;
+  }, []);
+
+  useEffect(() => {
+    if (response) {
+      setDataList(response.users);
+      setTotalDocuments((prev) => response.totalDocuments ?? prev);
+    }
+  }, [response]);
+
+  useEffect(() => {
+    if (responseSendCreds) {
+      toast.success(responseSendCreds.message);
+    }
+  }, [responseSendCreds]);
+
+  useEffect(() => {
+    if (responseChangeStatus) {
+      const { id, status } = responseChangeStatus;
+      const newDataList = [...dataList];
+      const indexToChange = newDataList.findIndex((list) => list._id == id);
+      newDataList[indexToChange].isActive = status;
+      toast.success("Customer's status has been changed successfully.");
+      setDataList(newDataList);
+    }
+  }, [responseChangeStatus]);
+
+  useEffect(() => {
+    if (responseDelete) {
+      const { id } = responseDelete;
+      let newDataList = [...dataList];
+      newDataList = newDataList.filter((list) => list._id != id);
+      setDataList(newDataList);
+      setTotalDocuments(newDataList?.length);
+      toast.success("Customer has been deleted successfully.");
+    }
+  }, [responseDelete]);
+
+  const fetchMoreData = ({ selected }) => {
+    setDataList([]);
+    const {
+      isActive,
+      firstName,
+      lastName,
+      contact,
+      email,
+      dateFrom,
+      dateTo,
+      name,
+      phonenumber,
+    } = getValues();
+
+    setPage(selected + 1);
+    request(
+      "GET",
+      searchQueryHandler(
+        selected + 1,
+        perPage,
+        currentSort.sortBy,
+        currentSort.order,
+        isActive,
+        name,
+        phonenumber,
+        email,
+        firstName,
+        lastName,
+        contact,
+        dateFrom,
+        dateTo
+      )
+    );
+  };
+
+  const onSearchHandler = (data) => {
+    let {
+      isActive,
+      firstName,
+      lastName,
+      contact,
+      email,
+      dateFrom,
+      dateTo,
+      name,
+      phonenumber,
+    } = getValues();
+
+    if (dateFrom && dateTo) {
+      if (Moment(dateFrom).isAfter(dateTo)) {
+        setError("dateTo", {
+          type: "manual",
+        });
+        return;
+      }
+    }
+    const updatedSearch = {};
+
+    if (firstName) updatedSearch.firstName = firstName;
+    if (lastName) updatedSearch.lastName = lastName;
+    if (contact) updatedSearch.contact = contact;
+    if (dateFrom) updatedSearch.dateFrom = dateFrom;
+    if (dateTo) updatedSearch.dateTo = dateTo;
+
+    if (phonenumber) updatedSearch.phonenumber = phonenumber;
+    if (email) updatedSearch.email = email;
+    if (isActive) updatedSearch.isActive = isActive;
+
+    setSearch(getValues());
+    setPage(1);
+  };
+
+  const onResetHandler = (e) => {
+    e.preventDefault();
+    resetField("isActive");
+    resetField("name");
+    resetField("lastName");
+    resetField("phonenumber");
+    resetField("email");
+    resetField("dateFrom");
+    resetField("dateTo");
+    resetField("name");
+    resetField("lastName");
+
+    setSearch({
+      isActive: "",
+      name: "",
+      phonenumber: "",
+      email: "",
+    });
+    request(
+      "GET",
+      searchQueryHandler(1, perPage, currentSort.sortBy, currentSort.order)
+    );
+    setPage(1);
+  };
+
+  useEffect(() => {
+    let {
+      isActive,
+      firstName,
+      lastName,
+      contact,
+      email,
+      dateFrom,
+      dateTo,
+      name,
+      phonenumber,
+    } = getValues();
+
+    request(
+      "GET",
+      searchQueryHandler(
+        1,
+        perPage,
+        currentSort.sortBy,
+        currentSort.order,
+        search.isActive,
+        search.phonenumber,
+        search.email,
+        search.name,
+        lastName,
+        contact,
+        dateFrom,
+        dateTo
+      )
+    );
+  }, [search]);
+
+  const perPageChangeHandler = (event) => {
+    const {
+      isActive,
+      firstName,
+      lastName,
+      contact,
+      email,
+      dateFrom,
+      dateTo,
+      name,
+      phonenumber,
+    } = getValues();
+
+    request(
+      "GET",
+      searchQueryHandler(
+        1,
+        event.target.value,
+        currentSort.sortBy,
+        currentSort.order,
+        isActive,
+        phonenumber,
+        email,
+        firstName,
+        lastName,
+        contact,
+        dateFrom,
+        dateTo
+      )
+    );
+    setPage(1);
+
+    setPerPage(event.target.value);
+  };
+
+  const sortingHandler = (sortBy) => {
+    const {
+      isActive,
+      firstName,
+      lastName,
+      contact,
+      email,
+      dateFrom,
+      dateTo,
+      name,
+      phonenumber,
+    } = getValues();
+
+    if (currentSort.sortBy == sortBy) {
+      const newOrder = currentSort.order === "asc" ? "desc" : "asc";
+      request(
+        "GET",
+        searchQueryHandler(
+          page,
+          perPage,
+          sortBy,
+          newOrder,
+          isActive,
+          phonenumber,
+          email,
+          firstName,
+          lastName,
+          contact,
+          dateFrom,
+          dateTo
+        )
+      );
+      setCurrentSort({ sortBy, order: newOrder });
+    } else {
+      request(
+        "GET",
+        searchQueryHandler(
+          page,
+          perPage,
+          sortBy,
+          "desc",
+          isActive,
+          phonenumber,
+          email,
+          firstName,
+          lastName,
+          contact,
+          dateFrom,
+          dateTo
+        )
+      );
+      setCurrentSort({ sortBy, order: "desc" });
+    }
+  };
+
+  const deleteHandler = (id) => {
+    MySwal.fire({
+      title: "Are you sure?",
+      text: "You want to delete this customer?",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonText: "Yes, delete it",
+      cancelButtonText: "No, cancel",
+      reverseButtons: true,
+    }).then((result) => {
+      if (result.isConfirmed) {
+        requestDelete("DELETE", `${apiName}`, { id });
+      } else if (result.isDismissed) {
+      }
+    });
+  };
+
+  const changeStatusHandler = (id) => {
+    const data = dataList.find((list) => list._id == id);
+    const status = !data.isActive;
+
+    MySwal.fire({
+      title: "Are you sure?",
+      text: "Want to change this status?",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonText: "Yes, change it",
+      cancelButtonText: "No, cancel",
+      reverseButtons: true,
+    }).then((result) => {
+      if (result.isConfirmed) {
+        requestChangeStatus("PUT", `${apiName}/status`, {
+          id,
+          status,
+        });
+      } else if (result.isDismissed) {
+      }
+    });
+  };
+  const sendCredentials = (id) => {
+    requestSendCreds("POST", `${apiName}/send-credentials`, { id });
+  };
+
+  const InputFields = [
+    {
+      label: "First Name",
+      name: "name",
+      required: false,
+    },
+    {
+      label: "Last Name",
+      name: "lastName",
+      required: false,
+    },
+    {
+      label: "Email",
+      name: "email",
+      required: false,
+    },
+    {
+      label: "Phone Number",
+      name: "phonenumber",
+      required: false,
+    },
+    {
+      isSelectInput: true,
+      label: "Status",
+      name: "isActive",
+      required: false,
+      children: (
+        <>
+          <option value="">{"Select an option"}</option>
+          <option value={true}> {"Activated"}</option>
+          <option value={false}>{"Deactivated"}</option>
+        </>
+      ),
+    },
+    {
+      label: "Date From",
+      name: "dateFrom",
+      isDate: true,
+      clearErrors,
+    },
+    {
+      label: "Date To",
+      name: "dateTo",
+      isDate: true,
+      clearErrors,
+      otherRegisterFields: {
+        manual: true,
+        feedback: "'To Date' cannot be smaller than 'From Date'",
+      },
+    },
+  ];
+
+  return (
+    <div
+      className="content  d-flex flex-column flex-column-fluid"
+      id="kt_content"
+    >
+      <Breadcrumb
+        title={titlePlural}
+        links={[{ to: "/", name: "Dashboard" }]}
+      />
+
+      <div className="d-flex flex-column-fluid">
+        <div className=" container ">
+          <div className="row">
+            <div className="col-12">
+              <div className="card card-custom card-stretch card-shadowless">
+                <div className="card-header">
+                  <div className="card-title"></div>
+                  <div className="card-toolbar">
+                    <a
+                      /*href="#!"*/
+                      className="btn btn-primary dropdown-toggle mr-2"
+                      data-toggle="collapse"
+                      data-target="#collapseOne6"
+                    >
+                      Search
+                    </a>
+
+                    <a
+                      href={`${API.PORT}/${exportQueryHandler(
+                        currentSort.sortBy,
+                        currentSort.order,
+                        search.isActive,
+                        search.phonenumber,
+                        search.email,
+                        search.firstName,
+                        search.lastName,
+                        search.dateFrom,
+                        search.dateTo
+                      )}`}
+                      target="_blank"
+                      className="btn btn-primary mr-2"
+                    >
+                      Export
+                    </a>
+
+                    {((roleId === 2 && !!permission["2_2"]) || roleId == 1) && (
+                      <Link to="/customer/add" className="btn btn-primary">
+                        Add New Customer
+                      </Link>
+                    )}
+                  </div>
+                </div>
+                <div className="card-body">
+                  <div
+                    className="accordion accordion-solid accordion-toggle-plus"
+                    id="accordionExample6"
+                  >
+                    <div
+                      id="collapseOne6"
+                      className="collapse"
+                      data-parent="#accordionExample6"
+                    >
+                      <div>
+                        <form
+                          onSubmit={handleSubmit(onSearchHandler)}
+                          className="kt-form kt-form--fit mb-0"
+                        >
+                          <div className="row mb-6">
+                            {InputFields.map((inputMain, index) => (
+                              <SearchInput
+                                key={index}
+                                {...inputMain}
+                                errors={errors}
+                                register={register}
+                              />
+                            ))}
+                          </div>
+
+                          <SearchSubmitButton
+                            handleSubmit={handleSubmit}
+                            onSearchHandler={onSearchHandler}
+                            onResetHandler={onResetHandler}
+                          />
+                        </form>
+                        <hr />
+                      </div>
+                    </div>
+                  </div>
+                  <div className="dataTables_wrapper ">
+                    <Table
+                      currentSort={currentSort}
+                      sortingHandler={sortingHandler}
+                      mainData={dataList}
+                      tableHeading={Object.keys(OBJ_TABLE)}
+                      tableData={Object.values(OBJ_TABLE)}
+                      renderAs={{
+                        profilepic: (value, id, data) =>
+                          data.profilePic ? (
+                            <img
+                              src={`${API.PORT}/${data.profilePic}`}
+                              alt=""
+                              data-fancybox
+                              height={50}
+                              width={80}
+                              style={{ cursor: "pointer" }}
+                            />
+                          ) : (
+                            <MdOutlineImageNotSupported />
+                          ),
+                      }}
+                      links={[
+                        {
+                          isLink: false,
+                          name: "Deactivate",
+                          click: changeStatusHandler,
+                          title: "Click To Activate",
+                          key: "2_3",
+                        },
+                        {
+                          isLink: false,
+                          name: "Activate",
+                          click: changeStatusHandler,
+                          title: "Click To Deactivate",
+                          key: "2_3",
+                        },
+                        {
+                          isLink: true,
+                          to: "/customer/view",
+                          name: "View",
+                          extraData: true,
+                          key: "2_4",
+                        },
+                        {
+                          isLink: true,
+                          to: "/customer/edit",
+                          name: "Edit",
+                          extraData: true,
+                          key: "2_5",
+                        },
+                        {
+                          isLink: false,
+                          name: "Delete",
+                          click: deleteHandler,
+                          key: "2_6",
+                        },
+                        {
+                          isLink: true,
+                          to: "/customer/change-password",
+                          name: "ChangePassword",
+                          extraData: true,
+                          title: "Change Password",
+                          key: "2_7",
+                        },
+
+                        {
+                          isLink: false,
+                          name: "SendCreds",
+                          click: sendCredentials,
+                          title: "Send Credentials",
+                          key: "2_8",
+                        },
+                      ]}
+                      onlyDate={{
+                        createdAt: "date",
+                        startDate: "dateTime",
+                        endDate: "dateTime",
+                      }}
+                    />
+
+                    {perPage !== 0 && (
+                      <Pagination
+                        page={page}
+                        totalDocuments={totalDocuments}
+                        getNewData={fetchMoreData}
+                        perPage={perPage}
+                        defaultPerPage={records_per_page}
+                        perPageChangeHandler={perPageChangeHandler}
+                        currentDocLength={dataList.length}
+                      />
+                    )}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ViewAll;

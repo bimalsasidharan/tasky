@@ -1,0 +1,281 @@
+
+    ----------------------------
+      URL = /all?page=1&sortBy=createdAt&order=desc&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer&per_page=0
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","sortBy":"createdAt","order":"desc","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer","per_page":"0"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMjA4NzkyMCwiZXhwIjoxNzYzNjQ1NTIwLCJpc3MiOiJub29ubWFyIn0.5Xp0RDvZwM_Szh1C1o7FtwscWUXZIECPSJjJ4t1oVLI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMjA4NzkyMCwiZXhwIjoxNzYzNjQ1NTIwLCJpc3MiOiJub29ubWFyIn0.5Xp0RDvZwM_Szh1C1o7FtwscWUXZIECPSJjJ4t1oVLI
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 01:02 PM
+    
+    ----------------------------
+      URL = /all?page=1&sortBy=createdAt&order=desc&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer&per_page=0
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","sortBy":"createdAt","order":"desc","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer","per_page":"0"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMjA4NzkyNywiZXhwIjoxNzYzNjQ1NTI3LCJpc3MiOiJub29ubWFyIn0.Sb3GSc_Jh_K2w3-UL0IJvJmZGGSXo5Of9fn-_XlwLUE
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMjA4NzkyNywiZXhwIjoxNzYzNjQ1NTI3LCJpc3MiOiJub29ubWFyIn0.Sb3GSc_Jh_K2w3-UL0IJvJmZGGSXo5Of9fn-_XlwLUE
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 01:02 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=undefined&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"undefined","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=undefined&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"undefined","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=undefined&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"undefined","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=undefined&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"undefined","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:04 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=undefined&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"undefined","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:04 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=createdAt&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"createdAt","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:05 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=createdAt&order=undefined&contact=&isActive=&firstName=undefined&lastName=undefined&email=&dateFrom=undefined&dateTo=undefined&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"createdAt","order":"undefined","contact":"","isActive":"","firstName":"undefined","lastName":"undefined","email":"","dateFrom":"undefined","dateTo":"undefined","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5623:9)
+      Message = Could not fetch users.
+      Time = 01:05 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:20 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:20 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:24 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:24 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:25 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:25 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=rrolines&email=&dateFrom=&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"rrolines","email":"","dateFrom":"","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:28 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:30 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:30 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:32 PM
+    
+    ----------------------------
+      URL = /all/user/exports?sortBy=&order=&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-11-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.exportUsersToExcel (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:5611:9)
+      Message = Could not fetch users.
+      Time = 01:33 PM
+    

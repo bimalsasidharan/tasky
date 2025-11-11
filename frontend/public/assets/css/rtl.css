@@ -1,0 +1,213 @@
+
+
+[dir="rtl"] #header .header_filled_btn {
+    margin: 0 23px  0 0;
+}
+[dir="rtl"] .h-img3 {
+    right: unset;
+    left: 0;
+}
+[dir="rtl"] .h-img1 {
+    left: 0;
+    right: 0;
+}
+
+[dir="rtl"] .why-para,[dir="rtl"]  .why-para p {
+    padding-left: 80px;
+    padding-right: 0;
+}
+
+[dir="rtl"] .why-left-sec::before {
+    right: unset;
+    left: 0;
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    -webkit-transform-style: preserve-3d;
+}
+
+[dir="rtl"] .arrow-icons {
+    left: -102px;
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    -webkit-transform-style: preserve-3d;
+    right: unset;
+}
+
+
+[dir="rtl"] .imgEffect {
+    text-align: right;
+    padding: 0  35px 0 112px;
+}
+[dir="rtl"] .founder-element figure {
+    left: unset;
+    right: 0;
+}
+[dir="rtl"] .founder-block {
+    margin: 0 auto 0 0;
+    padding: 80px 40px 0 0;
+    border-right: 20px solid var(--theme-primary-green-color);
+    border-left: 20px none;
+}
+[dir="rtl"] .line-element {
+    margin: 0 auto 0 0;
+}
+[dir="rtl"] .team-pic img {
+    border-radius: 100px 100px 0 100px;
+}
+[dir="rtl"] .login_textSlide {
+    padding: 0  45px 57px  255px;
+}
+[dir="rtl"] .right_relativeSlide {
+    left: 118px;
+    right: unset;
+}
+
+[dir="rtl"] .react-tel-input .selected-flag .arrow {
+    right: 23px;
+    left: unset;
+}
+
+
+[dir="rtl"]  #header .navbar-expand-lg .navbar-nav .nav-link.lang_drop {
+    padding-left: 5px;
+    padding-right: 32px;
+}
+[dir="rtl"] #header .flag_ico {
+    left: unset; 
+    right: 5px; 
+    top: 50%;
+}
+
+[dir="rtl"] #header .nav-link i {
+    margin: 0 7px 0 0;
+}
+
+[dir="rtl"] .dotsImg::after {
+    right: unset;
+    left: 0;
+}
+
+
+[dir="rtl"] .hero-banner::before {
+    left: unset;
+    right: 0px;
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    -webkit-transform-style: preserve-3d;
+}
+[dir="rtl"] .hero-banner::after {
+    right: unset;
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    -webkit-transform-style: preserve-3d;
+    left: 0;
+}
+[dir="rtl"] .profile-switch {
+    margin-left: 0;
+    margin-right: 40px;
+}
+[dir="rtl"]  .navbar-expand-lg .navbar-nav {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    align-items: center;
+}
+[dir="rtl"] .why-section .align-items-center {
+    direction: ltr;
+}
+[dir="rtl"] .why-options {
+    border-bottom: 1px solid #d7d7d7;
+    direction: rtl;
+}
+
+[dir="rtl"] .react-tel-input .form-control {
+    padding-right: 49px;
+    direction: rtl;
+}
+[dir="rtl"] .react-tel-input .selected-flag {
+    padding: 0 8px 0 5px;
+    border-radius: 3px 0 0 3px;
+}
+[dir="rtl"] .dashboard-nav-item {
+    padding-left: unset;
+    padding-right: 40px;
+}
+[dir="rtl"] .dashboard-nav-item .icon_holder {
+    right: 0;
+}
+[dir="rtl"]  .rmsc .search-clear-button {
+    right: unset;
+    left: 0;
+}
+[dir="rtl"] [type="password"] {
+    padding-left: 50px;
+}
+[dir="rtl"] .password_icon {
+    right: unset;
+    left: 18px;
+}
+[dir="rtl"] .content-right {
+    padding-left: 0;
+    padding-right: 36px;
+}
+[dir="rtl"] .accordion-button::after {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+[dir="rtl"] .message-link {
+    margin-left: 26px;
+    margin-right: 0;
+  }
+  [dir="rtl"] #header .extra_nav {
+    margin-left: 0;
+  }
+  [dir="rtl"] .user_dropdown .dropdown-menu.show {
+    right: unset;
+    left: 0;
+  }
+  [dir="rtl"] .user_dropdown {
+    margin-right: 23px;
+    margin-left: 23px;
+  }
+  [dir="rtl"] .navbar-brand {
+    margin: 0 0 0 auto;
+  }
+  [dir="rtl"] #header .navbar-expand-lg .navbar-nav .nav-item:last-child {
+    margin-right: 40px;
+  }
+
+
+[dir="rtl"] .search-layout .search-input {
+    border-radius: 12px  0px 0px 12px;
+}
+[dir="rtl"] .custom-dropdown-button {
+    border-radius: 0px 12px 12px  0px !important;
+}
+[dir="rtl"] .custom-dropdown-menu ul{
+    padding-right: 0;
+}
+[dir="rtl"] .custom-dropdown-button{
+    padding-right: 120px;
+}
+
+
+[dir="rtl"] .pointsbar li:after{
+    left: unset;
+    right: -50%;
+}
+
+[dir="rtl"] .setup-tabsBox #pills-tab {
+    padding-right: 0;
+}
+
+
+[dir="rtl"] .form-control.is-invalid{
+    background-position: left calc(0.375em + 0.1875rem) center;
+    padding-left: 40px;
+}
+[dir="rtl"] .form-control[type="email"] {
+	padding-right: 20px;
+}
+[dir="rtl"] .swiper-wrapper{
+    direction: ltr;
+}

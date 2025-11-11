@@ -1,0 +1,197 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 66ed279ee3d70ef6f282da04
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA2OTc5NDgsImV4cCI6MTc2MjI1NTU0OCwiaXNzIjoibm9vbm1hciJ9.CR6g2n7N6PGN81yrHPzI2VPB8Av-n-rMXAdSMJsnGv0
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA2OTc5NDgsImV4cCI6MTc2MjI1NTU0OCwiaXNzIjoibm9vbm1hciJ9.CR6g2n7N6PGN81yrHPzI2VPB8Av-n-rMXAdSMJsnGv0
+      AT = exports.getMyProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2111:7)
+      Message = Could not fetch user's data
+      Time = 05:24 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:05 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:06 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@23"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:06 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:39 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:86:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:40 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:86:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:40 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"Qwerty@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:86:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:40 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:86:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:40 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:41 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Qwerty@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:41 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:41 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:42 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Qwerty@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:96:7)
+      Message = Email or Password is incorrect
+      Time = 06:43 PM
+    

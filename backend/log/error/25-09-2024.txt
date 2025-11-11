@@ -1,0 +1,99 @@
+
+    ----------------------------
+      URL = /get-all-transaction
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 11:08 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 66ed279ee3d70ef6f282da04
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      AT = exports.getMyProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2096:7)
+      Message = Could not fetch user's data
+      Time = 12:29 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 66ed279ee3d70ef6f282da04
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      AT = exports.getMyProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2096:7)
+      Message = Could not fetch user's data
+      Time = 12:30 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 66ed279ee3d70ef6f282da04
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      AT = exports.getMyProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2096:7)
+      Message = Could not fetch user's data
+      Time = 12:31 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 66ed279ee3d70ef6f282da04
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      AT = exports.getMyProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2097:7)
+      Message = Could not fetch user's data
+      Time = 12:32 PM
+    
+    ----------------------------
+      URL = /create-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"create-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:861:7)
+      Message = Could not fetch user's data
+      Time = 01:14 PM
+    
+    ----------------------------
+      URL = /provider-dashboard-details
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"provider-dashboard-details"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MjcyNDc1NzAsImV4cCI6MTc1ODgwNTE3MCwiaXNzIjoibm9vbm1hciJ9.IlZQ_MEB_528EnItQGJ2lD5qZeVg8ax3Sxdz8cnZ4Gs
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:861:7)
+      Message = Could not fetch user's data
+      Time = 03:28 PM
+    

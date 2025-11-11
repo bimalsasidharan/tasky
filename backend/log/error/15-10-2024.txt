@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /get-single?id=670e4cd67d0008f53e42ce2a
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"id":"670e4cd67d0008f53e42ce2a"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 04:46 PM
+    

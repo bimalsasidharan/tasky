@@ -1,0 +1,29 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzI4OTEwNzU4fQ.X_29C7EHlr0yarSL9AtDmcpxfG397LjIEnBf1nizXps
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:45 AM
+    
+    ----------------------------
+      URL = /get-details/66f12deb8bf931081e0d102c?language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"en"}
+      Params = {"id":"66f12deb8bf931081e0d102c"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 11:38 AM
+    

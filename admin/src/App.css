@@ -1,0 +1,81 @@
+@media (min-width: 576px) {
+  .ReactModal__Content.ReactModal__Content--after-open.model_block {
+    max-width: 450px !important;
+    margin: 1.75rem auto;
+    box-shadow: 0 1px 9px 5px rgb(164 164 161 / 10%) !important;
+    width: 100%;
+    text-align: center;
+    margin-top: 10%;
+  }
+}
+
+.dataTables_wrapper .dataTable a.no_sort {
+  color: #3699ff !important;
+}
+
+input[type="checkbox"][readonly] {
+  pointer-events: none;
+}
+
+#kt_footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+/* .swal2-icon {
+  margin: 10px auto 0 auto;
+} */
+.services_cardTitle {
+  color: #5a5a5a;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+.card-icons img {
+  max-height: 45px;
+}
+.services_cardTitle {
+  color: #5a5a5a;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.droppable-area {
+  display: flex;
+  flex-wrap: wrap; /* Prevent wrapping of items */
+  overflow-x: auto; /* Add horizontal scroll if necessary */
+}
+
+/* Ensure the card items are laid out properly */
+.droppable-area > div {
+  margin-right: 16px; /* Add some spacing between items */
+}
+
+.pdfDesignBox {
+  border-radius: 5px;
+  border: 1px solid #e5e7ec;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 45px;
+  padding: 6px 12px;
+  width: fit-content;
+  margin: 8px 0 5px;
+  color: #3e3e40;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.job_resumeFlex .pdfDesignBox {
+  padding: 6px;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  justify-content: center;
+}

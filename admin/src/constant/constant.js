@@ -1,0 +1,1 @@
+export const imgArray = ["image/png", "image/jpeg", "image/jpg"];

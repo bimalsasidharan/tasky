@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6655bbeac5ef6478c9ab2991
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTk0OTQ2NTgsImV4cCI6MTc1MTA1MjI1OCwiaXNzIjoibm9vbm1hciJ9.EQTPgpBuOo9j42r-t6diwngYMGSMskhfHTTOkZmY-yc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTk0OTQ2NTgsImV4cCI6MTc1MTA1MjI1OCwiaXNzIjoibm9vbm1hciJ9.EQTPgpBuOo9j42r-t6diwngYMGSMskhfHTTOkZmY-yc
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 06:54 PM
+    

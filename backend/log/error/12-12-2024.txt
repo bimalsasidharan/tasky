@@ -1,0 +1,155 @@
+
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:101:7)
+      Message = Email or Password is incorrect
+      Time = 04:38 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"367902","step":"verify"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:08 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"441207","step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:13 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"769569","step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:14 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Systme@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:101:7)
+      Message = Email or Password is incorrect
+      Time = 05:16 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"535097","step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:16 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"815565","step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:19 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"sfdf","step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:20 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:53 PM
+    
+    ----------------------------
+      URL = /2fa/token/verify
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"OTP":"849502","step":"login"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 05:53 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System2123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:101:7)
+      Message = Email or Password is incorrect
+      Time = 05:59 PM
+    

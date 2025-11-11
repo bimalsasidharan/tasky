@@ -1,0 +1,57 @@
+
+    ----------------------------
+      URL = /get-messages?page=&limit=&friendConversationID=68358c03eb14685beb099f31
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"","limit":"","friendConversationID":"68358c03eb14685beb099f31"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmIxY2VlMWQ3Zjk0OGE3YTAzNjZhOCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3NTYzNjEyNTYsImV4cCI6MTc4NzkxODg1NiwiaXNzIjoibm9vbm1hciJ9.7uiOibWiZ6KSUIJj-z2V04FDf-EyaK4PZX5oLHzr5JU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:05 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmIxY2VlMWQ3Zjk0OGE3YTAzNjZhOCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3NTYzNjEyNTYsImV4cCI6MTc4NzkxODg1NiwiaXNzIjoibm9vbm1hciJ9.7uiOibWiZ6KSUIJj-z2V04FDf-EyaK4PZX5oLHzr5JU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:05 PM
+    
+    ----------------------------
+      URL = /get-messages?page=&limit=&friendConversationID=68358c03eb14685beb099f31
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"","limit":"","friendConversationID":"68358c03eb14685beb099f31"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 12:05 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MzU4NmI5ZWIxNDY4NWJlYjA5OTg3NiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NTYzNjI5MDQsImV4cCI6MTc4NzkyMDUwNCwiaXNzIjoibm9vbm1hciJ9.AF-5GuJemMhhKcDb4zlUuVv9o4E4jRdnYT6r4hjhues
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:06 PM
+    

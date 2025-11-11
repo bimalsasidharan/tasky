@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /get-details/66ab2719263ffaf70918ec2c?language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"en"}
+      Params = {"id":"66ab2719263ffaf70918ec2c"}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:27 AM
+    

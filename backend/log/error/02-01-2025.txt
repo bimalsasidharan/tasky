@@ -1,0 +1,57 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI2NjE0ZjA2MjUyYzUxNzcxN2U2YTRjNzIiLCJzY29wZSI6eyJuYW1lIjoiRGhydXYgS3VtYXIgU2luZ2ggSnVuaW9yIiwiZW1haWwiOiJkaHJ1djRAeW9wbWFpbC5jb20iLCJtb2JpbGUiOiIyNTg3OTY0MTMwIn0sImlhdCI6MTczNTc5Njg2MX0.Vr-2uB42UWTPBEIymBCKOJTLQ23iqZoJvn9iNW_s5zs
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:26 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjMzLCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MiwiaWF0IjoxNzM1ODAyNTYxfQ.doU9DR9crRI3P2eGZOAwV1J70_5-ZodB6V0LJpTlQjE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:16 PM
+    
+    ----------------------------
+      URL = /provider/profile-reach
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 01:16 PM
+    
+    ----------------------------
+      URL = /provider/dashboard-graph-details?key=weekly&startOfdate=2025-01-02&endOfDate=2025-01-02
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2025-01-02","endOfDate":"2025-01-02"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 01:16 PM
+    

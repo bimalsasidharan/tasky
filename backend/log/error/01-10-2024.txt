@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /get-friend-list?search=polla
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":"polla"}
+      Params = {}
+      Header = Bearer count_unseen_message
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 04:55 PM
+    

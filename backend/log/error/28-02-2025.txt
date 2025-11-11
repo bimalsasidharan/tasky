@@ -1,0 +1,99 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQwNjU2ODc2fQ.ECI8Hkudl_REEgotGtVcYMfv1lEm0_FTAEXY89JzzBw
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:43 AM
+    
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQwNzI1MzU1fQ.ivIoZ5Y5iXA8k452yS78SoSl0O8_bD9f2S78SBL01L8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:19 PM
+    
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQwNzI1MzU1fQ.ivIoZ5Y5iXA8k452yS78SoSl0O8_bD9f2S78SBL01L8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:19 PM
+    
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQwNzI1Mzg4fQ.d482-yJQjoDvSgqUIZhyXxG8bA1Zdjl3B1QS5WO1OiE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:19 PM
+    
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQwNzI1Mzg4fQ.d482-yJQjoDvSgqUIZhyXxG8bA1Zdjl3B1QS5WO1OiE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:19 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzQwNzI1Mzg4fQ.d482-yJQjoDvSgqUIZhyXxG8bA1Zdjl3B1QS5WO1OiE
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:25 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:101:7)
+      Message = Email or Password is incorrect
+      Time = 04:44 PM
+    

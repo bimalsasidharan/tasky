@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /resend-otp
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"type":"forgotpassword"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.resendOtp (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1371:7)
+      Message = Something went wrong #a
+      Time = 04:04 PM
+    

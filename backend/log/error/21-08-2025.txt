@@ -1,0 +1,99 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDEwOTUxMzcsImlhdCI6MTc0MTAwODczNywiZW1haWwiOiJhZG1pbkBnZHMuY29tIn0.0fMbFEsagCOkFMhNE95ArwyDB63qpLjw3w4tTt_cym4
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:56 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 12:57 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 12:58 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 01:04 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 01:04 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"system@123","remember_me":false,"role":"customer","language":"en"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:555:11)
+      Message = Your account been blocked. Please contact admin.
+      Time = 01:10 PM
+    
+    ----------------------------
+      URL = undefined
+      Method = undefined
+      userId = undefined
+      isAdmin = undefined
+      Body = undefined
+      Query = undefined
+      Params = undefined
+      Header = undefined
+      Token = undefined
+      AT = /home/tasky/web/tasky.dev.obdemo.com/public_html/backend/utils/helper.js:112:11
+      Message = Something went wrong while sending email.
+      Time = 01:11 PM
+    

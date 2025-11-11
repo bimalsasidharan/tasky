@@ -1,0 +1,43 @@
+
+    ----------------------------
+      URL = /66ed279ee3d70ef6f282da04
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66ed279ee3d70ef6f282da04"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDk5MzUzNSwiZXhwIjoxNzcyNTUxMTM1LCJpc3MiOiJub29ubWFyIn0.ommLnL3ci2kbj2VB13TuqDtRqsD5S-CfWLl77AwtfUA
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:910:7)
+      Message = Could not fetch user's data
+      Time = 02:58 PM
+    
+    ----------------------------
+      URL = /66ed279ee3d70ef6f282da04
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66ed279ee3d70ef6f282da04"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDk5MzUzNSwiZXhwIjoxNzcyNTUxMTM1LCJpc3MiOiJub29ubWFyIn0.ommLnL3ci2kbj2VB13TuqDtRqsD5S-CfWLl77AwtfUA
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:910:7)
+      Message = Could not fetch user's data
+      Time = 02:58 PM
+    
+    ----------------------------
+      URL = /66ed279ee3d70ef6f282da04
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66ed279ee3d70ef6f282da04"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MDk5MzUzNSwiZXhwIjoxNzcyNTUxMTM1LCJpc3MiOiJub29ubWFyIn0.ommLnL3ci2kbj2VB13TuqDtRqsD5S-CfWLl77AwtfUA
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:910:7)
+      Message = Could not fetch user's data
+      Time = 03:01 PM
+    

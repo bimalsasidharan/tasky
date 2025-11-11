@@ -1,0 +1,1247 @@
+
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTI5YTUyZjAxYmViOTBkZmFlMGU1YyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTc2NzIsImV4cCI6MTc1ODExNTI3MiwiaXNzIjoibm9vbm1hciJ9.1yYwumDW8mIOLki2nuNVtG_EhChJXgjjt-q9Wsju2Og
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 02:54 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTI5YTUyZjAxYmViOTBkZmFlMGU1YyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTc2NzIsImV4cCI6MTc1ODExNTI3MiwiaXNzIjoibm9vbm1hciJ9.1yYwumDW8mIOLki2nuNVtG_EhChJXgjjt-q9Wsju2Og
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 02:54 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTI5YTUyZjAxYmViOTBkZmFlMGU1YyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTc2NzIsImV4cCI6MTc1ODExNTI3MiwiaXNzIjoibm9vbm1hciJ9.1yYwumDW8mIOLki2nuNVtG_EhChJXgjjt-q9Wsju2Og
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 02:55 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTdjNGUyYzdkY2RkMTIwZWZiZmIwNyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTY4NjYsImV4cCI6MTc1ODExNDQ2NiwiaXNzIjoibm9vbm1hciJ9.D_6kYKL4j2UqaBSmXdYTBdf28l1_zrdN7QCmh1PSwLo
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 02:58 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan?language=undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"undefined"}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:02 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan?language=undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"undefined"}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:02 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan?language=undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"undefined"}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:02 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:03 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:03 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:03 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:03 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:03 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:03 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTdjNGUyYzdkY2RkMTIwZWZiZmIwNyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTY4NjYsImV4cCI6MTc1ODExNDQ2NiwiaXNzIjoibm9vbm1hciJ9.D_6kYKL4j2UqaBSmXdYTBdf28l1_zrdN7QCmh1PSwLo
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTI5YTUyZjAxYmViOTBkZmFlMGU1YyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTc2NzIsImV4cCI6MTc1ODExNTI3MiwiaXNzIjoibm9vbm1hciJ9.1yYwumDW8mIOLki2nuNVtG_EhChJXgjjt-q9Wsju2Og
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /get-subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-subscription-plan"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZTI5YTUyZjAxYmViOTBkZmFlMGU1YyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MjY1NTc2NzIsImV4cCI6MTc1ODExNTI3MiwiaXNzIjoibm9vbm1hciJ9.1yYwumDW8mIOLki2nuNVtG_EhChJXgjjt-q9Wsju2Og
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:842:7)
+      Message = Could not fetch user's data
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:06 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:18 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:19 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:55 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:55 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:55 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:59 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:59 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:59 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:59 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:59 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:59 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:00 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:00 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:00 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:00 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:01 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:03 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:03 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:03 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:03 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:07 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:08 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:10 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:10 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:10 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:11 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:11 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:16 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:19 PM
+    
+    ----------------------------
+      URL = /fetch/subscription-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:21 PM
+    

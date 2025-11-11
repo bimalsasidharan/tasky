@@ -1,0 +1,71 @@
+
+    ----------------------------
+      URL = /success
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"success"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:930:7)
+      Message = Could not fetch user's data
+      Time = 06:02 PM
+    
+    ----------------------------
+      URL = /success
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"success"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:930:7)
+      Message = Could not fetch user's data
+      Time = 06:02 PM
+    
+    ----------------------------
+      URL = /success
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"success"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:930:7)
+      Message = Could not fetch user's data
+      Time = 06:02 PM
+    
+    ----------------------------
+      URL = /success
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"success"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:930:7)
+      Message = Could not fetch user's data
+      Time = 06:03 PM
+    
+    ----------------------------
+      URL = /success
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"success"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:930:7)
+      Message = Could not fetch user's data
+      Time = 06:03 PM
+    

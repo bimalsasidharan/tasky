@@ -1,0 +1,267 @@
+
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:48 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:49 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:49 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:49 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:49 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:49 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:49 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:50 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:50 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 10:52 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":" 11:02 AM Task@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 11:05 AM
+    
+    ----------------------------
+      URL = /
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"66e40231699f0a28b971bd38","isProfilePicRemove":"false","lastName":"tt","firstName":"kunal","email":"kunal123@yopmail.com","contact":"156575676867879","countryCode":"1","businessName":"electric","businessemail":"kunal123@yopmail.com","address1":"English Bay Beach, Beach Avenue, Vancouver, BC, Canada","address2":"ajmer","city":"Vancouver","postalcode":"V6C 3C1","country":"Canada","description":"dsgdfg","contactPersonName":"New PP","contactPersonPhoneNumber":"154657567","contactPersonCountrycode":"1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyNjIyMTM1MiwiZXhwIjoxNzU3Nzc4OTUyLCJpc3MiOiJub29ubWFyIn0.uVqsENPaj_W0orXjn66LC5IdYESXXNQwBTTqlpmwHzk
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyNjIyMTM1MiwiZXhwIjoxNzU3Nzc4OTUyLCJpc3MiOiJub29ubWFyIn0.uVqsENPaj_W0orXjn66LC5IdYESXXNQwBTTqlpmwHzk
+      AT = exports.updateUser (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1009:9)
+      Message = Couldn't update user
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = /
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"66e40231699f0a28b971bd38","isProfilePicRemove":"false","lastName":"tt","firstName":"kunal","email":"kunal123@yopmail.com","contact":"156575676867879","countryCode":"1","businessName":"electric","businessemail":"kunal123@yopmail.com","address1":"English Bay Beach, Beach Avenue, Vancouver, BC, Canada","address2":"ajmer","city":"Vancouver","postalcode":"V6C 3C1","country":"Canada","description":"dsgdfg","contactPersonName":"New PP","contactPersonPhoneNumber":"154657567","contactPersonCountrycode":"1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyNjIyMTQ1OCwiZXhwIjoxNzU3Nzc5MDU4LCJpc3MiOiJub29ubWFyIn0.E5wVN9u9en_hW45DVF4SMep_KXLuiRL7K0JoJ_xYWmc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyNjIyMTQ1OCwiZXhwIjoxNzU3Nzc5MDU4LCJpc3MiOiJub29ubWFyIn0.E5wVN9u9en_hW45DVF4SMep_KXLuiRL7K0JoJ_xYWmc
+      AT = exports.updateUser (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1009:9)
+      Message = Couldn't update user
+      Time = 03:28 PM
+    
+    ----------------------------
+      URL = /
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"66e40231699f0a28b971bd38","isProfilePicRemove":"false","lastName":"tt","firstName":"kunal","email":"kunal123@yopmail.com","contact":"156575676867879","countryCode":"1","businessName":"electric","businessemail":"kunal123@yopmail.com","address1":"English Bay Beach, Beach Avenue, Vancouver, BC, Canada","address2":"ajmer","city":"Vancouver","postalcode":"V6C 3C1","country":"Canada","description":"dsgdfg","contactPersonName":"New PP","contactPersonPhoneNumber":"154657567","contactPersonCountrycode":"1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyNjIyMTQ1OCwiZXhwIjoxNzU3Nzc5MDU4LCJpc3MiOiJub29ubWFyIn0.E5wVN9u9en_hW45DVF4SMep_KXLuiRL7K0JoJ_xYWmc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyNjIyMTQ1OCwiZXhwIjoxNzU3Nzc5MDU4LCJpc3MiOiJub29ubWFyIn0.E5wVN9u9en_hW45DVF4SMep_KXLuiRL7K0JoJ_xYWmc
+      AT = exports.updateUser (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1009:9)
+      Message = Couldn't update user
+      Time = 03:28 PM
+    
+    ----------------------------
+      URL = /get/single/subscription-plan/66e4168778fa2349d71963a3
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66e4168778fa2349d71963a3"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 04:46 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:83:7)
+      Message = Your email is not registered with Tasky.
+      Time = 04:47 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:83:7)
+      Message = Your email is not registered with Tasky.
+      Time = 04:47 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 04:47 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:93:7)
+      Message = Email or Password is incorrect
+      Time = 04:47 PM
+    

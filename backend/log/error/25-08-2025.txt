@@ -1,0 +1,253 @@
+
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 12:08 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 12:08 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 12:10 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebet01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 12:17 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 01:11 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Harding","firstName":"Melissa","email":"xakysa@mailinator.com","contact":"19237955234","countryCode":"1","businessName":"Graiden Wooten","businessemail":"zuserixin@mailinator.com","address1":"undefined","address2":"Animi incididunt hi","city":"Impedit iste enim c","postalcode":"Asperiores placeat","country":"Architecto cum repud","description":"Rerum ut beatae ex s","longitude":"undefined","latitude":"undefined","contactPersonName":"Nell Lott","contactPersonPhoneNumber":"14131025801","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:261:9)
+      Message = Could not create user.
+      Time = 04:08 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Harding","firstName":"Melissa","email":"xakysa@mailinator.com","contact":"19237955234","countryCode":"1","businessName":"Graiden Wooten","businessemail":"zuserixin@mailinator.com","address1":"undefined","address2":"Animi incididunt hi","city":"Impedit iste enim c","postalcode":"Asperiores placeat","country":"Architecto cum repud","description":"Rerum ut beatae ex s","longitude":"undefined","latitude":"undefined","contactPersonName":"Nell Lott","contactPersonPhoneNumber":"14131025801","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:264:9)
+      Message = Could not create user.
+      Time = 04:11 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Harding","firstName":"Melissa","email":"xakysa@mailinator.com","contact":"19237955234","countryCode":"1","businessName":"Graiden Wooten","businessemail":"zuserixin@mailinator.com","address1":"undefined","address2":"Animi incididunt hi","city":"Impedit iste enim c","postalcode":"Asperiores placeat","country":"Architecto cum repud","description":"Rerum ut beatae ex s","longitude":"undefined","latitude":"undefined","contactPersonName":"Nell Lott","contactPersonPhoneNumber":"14131025801","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:264:9)
+      Message = Could not create user.
+      Time = 04:12 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Robinson","firstName":"Sonya","email":"ramuref@mailinator.com","contact":"16551095316","countryCode":"1","businessName":"Brynne Mcgee","businessemail":"jotume@mailinator.com","address1":"undefined","address2":"Voluptatem et ipsum","city":"Sint deserunt eaque","postalcode":"Velit ea ratione sed","country":"Sunt qui consequatur","description":"Minima pariatur Tem","longitude":"undefined","latitude":"undefined","contactPersonName":"Jesse Simon","contactPersonPhoneNumber":"15528044251","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:264:9)
+      Message = Could not create user.
+      Time = 04:12 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Robinson","firstName":"Sonya","email":"ramuref@mailinator.com","contact":"16551095316","countryCode":"1","businessName":"Brynne Mcgee","businessemail":"jotume@mailinator.com","address1":"undefined","address2":"Voluptatem et ipsum","city":"Sint deserunt eaque","postalcode":"Velit ea ratione sed","country":"Sunt qui consequatur","description":"Minima pariatur Tem","longitude":"undefined","latitude":"undefined","contactPersonName":"Jesse Simon","contactPersonPhoneNumber":"15528044251","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:266:9)
+      Message = Could not create user.
+      Time = 04:14 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Robinson","firstName":"Sonya","email":"ramuref@mailinator.com","contact":"16551095316","countryCode":"1","businessName":"Brynne Mcgee","businessemail":"jotume@mailinator.com","address1":"undefined","address2":"Voluptatem et ipsum","city":"Sint deserunt eaque","postalcode":"Velit ea ratione sed","country":"Sunt qui consequatur","description":"Minima pariatur Tem","longitude":"undefined","latitude":"undefined","contactPersonName":"Jesse Simon","contactPersonPhoneNumber":"15528044251","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:266:9)
+      Message = Could not create user.
+      Time = 04:15 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Robinson","firstName":"Sonya","email":"ramuref@mailinator.com","contact":"16551095316","countryCode":"1","businessName":"Brynne Mcgee","businessemail":"jotume@mailinator.com","address1":"undefined","address2":"Voluptatem et ipsum","city":"Sint deserunt eaque","postalcode":"Velit ea ratione sed","country":"Sunt qui consequatur","description":"Minima pariatur Tem","longitude":"undefined","latitude":"undefined","contactPersonName":"Jesse Simon","contactPersonPhoneNumber":"15528044251","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:266:9)
+      Message = Could not create user.
+      Time = 04:19 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Robinson","firstName":"Sonya","email":"ramuref@mailinator.com","contact":"16551095316","countryCode":"1","businessName":"Brynne Mcgee","businessemail":"jotume@mailinator.com","address1":"undefined","address2":"Voluptatem et ipsum","city":"Sint deserunt eaque","postalcode":"Velit ea ratione sed","country":"Sunt qui consequatur","description":"Minima pariatur Tem","longitude":"undefined","latitude":"undefined","contactPersonName":"Jesse Simon","contactPersonPhoneNumber":"15528044251","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:266:9)
+      Message = Could not create user.
+      Time = 04:20 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Robinson","firstName":"Sonya","email":"ramuref@mailinator.com","contact":"16551095316","countryCode":"1","businessName":"Brynne Mcgee","businessemail":"jotume@mailinator.com","address1":"undefined","address2":"Voluptatem et ipsum","city":"Sint deserunt eaque","postalcode":"Velit ea ratione sed","country":"Sunt qui consequatur","description":"Minima pariatur Tem","longitude":"undefined","latitude":"undefined","contactPersonName":"Jesse Simon","contactPersonPhoneNumber":"15528044251","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExODMxOSwiZXhwIjoxNzg3Njc1OTE5LCJpc3MiOiJub29ubWFyIn0.POyIIhd-XiAi_DmPwD-SAC_YM97RZJiXsMR6hIX3Jxc
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:266:9)
+      Message = Could not create user.
+      Time = 04:20 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Lloyd","firstName":"Nevada","email":"qoniz@mailinator.com","contact":"13783249394","countryCode":"1","businessName":"Rana Mason","businessemail":"nyfyzyfyn@mailinator.com","address1":"undefined","address2":"Amet aliquip fugit","city":"Minima qui quaerat n","postalcode":"Tempore alias ipsam","country":"Quaerat quasi omnis","description":"Vel in eiusmod fugit","longitude":"undefined","latitude":"undefined","contactPersonName":"Geoffrey Wynn","contactPersonPhoneNumber":"12354154019","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExOTExMSwiZXhwIjoxNzg3Njc2NzExLCJpc3MiOiJub29ubWFyIn0.14aBv1FStyKqLsbYIFKxZZFvkvvGmSLHRxU89nHyM58
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc1NjExOTExMSwiZXhwIjoxNzg3Njc2NzExLCJpc3MiOiJub29ubWFyIn0.14aBv1FStyKqLsbYIFKxZZFvkvvGmSLHRxU89nHyM58
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:268:9)
+      Message = Could not create user.
+      Time = 04:23 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzI3LCJpc0FkbWluIjp0cnVlLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTAyNTIyNjUsImV4cCI6MTc1MDMzODY2NX0.1bsxy5h6J1oUCO8flDOrmCKYE-FoIl-AEbs8FS4lBTA
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 05:53 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"panel@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:19 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@mailinator.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:91:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:20 PM
+    

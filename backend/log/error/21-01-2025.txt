@@ -1,0 +1,113 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBZG1pbiI6dHJ1ZSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzM3Mzc4OTExLCJleHAiOjE3Mzc0NjUzMTF9.2VeWKTdNIhSXZ7v5wY0MtNftLLo7d-4V7FhJE1XVkA4
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:24 PM
+    
+    ----------------------------
+      URL = /NDA
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {}
+      Params = {"id":"NDA"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/setting.js:149:7)
+      Message = Something went wrong while fetching setting
+      Time = 05:20 PM
+    
+    ----------------------------
+      URL = /NDA
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {}
+      Params = {"id":"NDA"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/setting.js:149:7)
+      Message = Something went wrong while fetching setting
+      Time = 06:03 PM
+    
+    ----------------------------
+      URL = /NDA
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {}
+      Params = {"id":"NDA"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/setting.js:149:7)
+      Message = Something went wrong while fetching setting
+      Time = 06:03 PM
+    
+    ----------------------------
+      URL = /NDA
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {}
+      Params = {"id":"NDA"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNzQ2MDIwMSwiZXhwIjoxNzY5MDE3ODAxLCJpc3MiOiJub29ubWFyIn0.cPAuk6CfBETJbH_xjUmN413xWIqV9fkwPdy_MMZJhOg
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/setting.js:149:7)
+      Message = Something went wrong while fetching setting
+      Time = 06:03 PM
+    
+    ----------------------------
+      URL = /update/nda/text
+      Method = PUT
+      userId = undefined
+      isAdmin = undefined
+      Body = {"data":{"ar":"Arabic","en":"English"},"key":"NDA.text"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.updateNDA_text (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/setting.js:572:7)
+      Message = Something went wrong while updating settings
+      Time = 06:27 PM
+    
+    ----------------------------
+      URL = /get-friend-list?search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"search":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBZG1pbiI6dHJ1ZSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzM3NDYxMjM5LCJleHAiOjE3Mzc1NDc2Mzl9.kHXnxzoH4Ta1DGWkhz60gIbRXn-ln6pSdiy-YqWFRYQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 06:46 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaXNBZG1pbiI6dHJ1ZSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzM3NDYxMjM5LCJleHAiOjE3Mzc1NDc2Mzl9.kHXnxzoH4Ta1DGWkhz60gIbRXn-ln6pSdiy-YqWFRYQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 06:46 PM
+    

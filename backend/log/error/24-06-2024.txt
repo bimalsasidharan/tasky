@@ -1,0 +1,365 @@
+
+    ----------------------------
+      URL = /create
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Fourteen","firstName":"Customer","email":"provider13@mailinator.com","contact":"234234234234","password":"System@123","countryCode":"1","role":"customer"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxOTIwNTE5NCwiZXhwIjoxNzUwNzYyNzk0LCJpc3MiOiJub29ubWFyIn0.eU3uZOMGiA-QR8Xf85n3gNEeIvARI8LWmZ2PYYdSf3Y
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxOTIwNTE5NCwiZXhwIjoxNzUwNzYyNzk0LCJpc3MiOiJub29ubWFyIn0.eU3uZOMGiA-QR8Xf85n3gNEeIvARI8LWmZ2PYYdSf3Y
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:68:7)
+      Message = User email already exits.
+      Time = 10:30 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 11:54 AM
+    
+    ----------------------------
+      URL = /account-delete
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"account-delete"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:612:7)
+      Message = Could not fetch user's data
+      Time = 11:55 AM
+    
+    ----------------------------
+      URL = /account-delete
+      Method = DELETE
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 12:01 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMDU2MjUsImV4cCI6MTc1MDc2MzIyNSwiaXNzIjoibm9vbm1hciJ9.rBWoObERWiDa7THeJSN4ohZJTta3hVZbBWSeLx9vI3s
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:01 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMDU2MjUsImV4cCI6MTc1MDc2MzIyNSwiaXNzIjoibm9vbm1hciJ9.rBWoObERWiDa7THeJSN4ohZJTta3hVZbBWSeLx9vI3s
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:01 PM
+    
+    ----------------------------
+      URL = /
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"question":"Test Question en","answer":"<p>test answer en</p>\n","subData":[{"languageCode":"en","question":"Test Question en","answer":"<p>test answer en</p>\n"},{"languageCode":"ar","question":"Test Question Ar","answer":"<p>Test Answer ar</p>\n"}]}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxOTIxMDQ1NiwiZXhwIjoxNzUwNzY4MDU2LCJpc3MiOiJub29ubWFyIn0.K-QKlEn4AbN4aoUM2fSQcRFLFlYUOOPiFMxtJzmWMdo
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:01 PM
+    
+    ----------------------------
+      URL = /account-delete
+      Method = DELETE
+      userId = 6655bbeac5ef6478c9ab2991
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTA3NTYsImV4cCI6MTc1MDc2ODM1NiwiaXNzIjoibm9vbm1hciJ9.K9X92v1BqtNeZ1SWZC1WHYHIMEchggGsMK_DSDg2LXg
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTA3NTYsImV4cCI6MTc1MDc2ODM1NiwiaXNzIjoibm9vbm1hciJ9.K9X92v1BqtNeZ1SWZC1WHYHIMEchggGsMK_DSDg2LXg
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 12:05 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6655bbeac5ef6478c9ab2991
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTE4NTQsImV4cCI6MTc1MDc2OTQ1NCwiaXNzIjoibm9vbm1hciJ9.axdVbS9kYaTndxihyeajH3squrMMKKW_NxbAOs5XfZ4
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTE4NTQsImV4cCI6MTc1MDc2OTQ1NCwiaXNzIjoibm9vbm1hciJ9.axdVbS9kYaTndxihyeajH3squrMMKKW_NxbAOs5XfZ4
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 12:20 PM
+    
+    ----------------------------
+      URL = /account-delete
+      Method = DELETE
+      userId = 6655bbeac5ef6478c9ab2991
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTE4NTQsImV4cCI6MTc1MDc2OTQ1NCwiaXNzIjoibm9vbm1hciJ9.axdVbS9kYaTndxihyeajH3squrMMKKW_NxbAOs5XfZ4
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTE4NTQsImV4cCI6MTc1MDc2OTQ1NCwiaXNzIjoibm9vbm1hciJ9.axdVbS9kYaTndxihyeajH3squrMMKKW_NxbAOs5XfZ4
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 12:22 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6655bbeac5ef6478c9ab2991
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTE5NjAsImV4cCI6MTc1MDc2OTU2MCwiaXNzIjoibm9vbm1hciJ9.XrZ1QhFtLEzB9g8nm_S0Jr084gBtSozJo2_Og1vYAXY
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTE5NjAsImV4cCI6MTc1MDc2OTU2MCwiaXNzIjoibm9vbm1hciJ9.XrZ1QhFtLEzB9g8nm_S0Jr084gBtSozJo2_Og1vYAXY
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 12:22 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"vopinal132@huleos.com","password":"test@123","remember_me":false,"role":"customer"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:312:11)
+      Message = Your account has been deleted.
+      Time = 12:23 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"vopinal132@huleos.com","password":"test@123","remember_me":false,"role":"customer"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:312:11)
+      Message = Your account has been deleted.
+      Time = 12:23 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"vopinal132@huleos.com","password":"test@123","remember_me":false,"role":"customer"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:312:11)
+      Message = Your account has been deleted.
+      Time = 12:23 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMDUyMDUsImV4cCI6MTc1MDc2MjgwNSwiaXNzIjoibm9vbm1hciJ9.Fz8MTcp8UwufJZGbqKUK5icFa9I0L7adogJzsqUMsjA
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:37 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMDUyMDUsImV4cCI6MTc1MDc2MjgwNSwiaXNzIjoibm9vbm1hciJ9.Fz8MTcp8UwufJZGbqKUK5icFa9I0L7adogJzsqUMsjA
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:38 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMDUyMDUsImV4cCI6MTc1MDc2MjgwNSwiaXNzIjoibm9vbm1hciJ9.Fz8MTcp8UwufJZGbqKUK5icFa9I0L7adogJzsqUMsjA
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:38 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzkxOTIxYzY4MDM0YzljNjNlN2UzYyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMTIzNDMsImV4cCI6MTc1MDc2OTk0MywiaXNzIjoibm9vbm1hciJ9.qWgXHx1kJ1fOsJFNqw7p9la7YwasET9tE3yJ3j-Lw88
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 04:46 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:52 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:53 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:53 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:54 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:55 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:55 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTkyMzEzMzksImV4cCI6MTc1MDc4ODkzOSwiaXNzIjoibm9vbm1hciJ9.X0nJzEMCcKMCYycBo1fV6HI0P4UKVk_damAWAjQUji8
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:109:9)
+      Message = Login again to perform actions.
+      Time = 05:59 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com","password":"System@123","remember_me":false,"role":"customer"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:322:11)
+      Message = Your account been blocked. Please contact admin.
+      Time = 06:00 PM
+    

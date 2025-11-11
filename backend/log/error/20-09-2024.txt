@@ -1,0 +1,141 @@
+
+    ----------------------------
+      URL = /fetch/promotion-plan
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 11:23 AM
+    
+    ----------------------------
+      URL = /get-info
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 12:46 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed241c3c5e565af80b5dec","otp":"5286","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 12:58 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed241c3c5e565af80b5dec","otp":"5286","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 12:59 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed25153c5e565af80b5e21","otp":"7328","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 01:02 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed25153c5e565af80b5e21","otp":"7328","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed25153c5e565af80b5e21","otp":"7328","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed25153c5e565af80b5e21","otp":"7328","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed25153c5e565af80b5e21","otp":"7328","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 01:03 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"66ed25153c5e565af80b5e21","otp":"7328","language":"en"}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1966:7)
+      Message = Something went wrong #a
+      Time = 01:07 PM
+    

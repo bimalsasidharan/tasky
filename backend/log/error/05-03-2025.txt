@@ -1,0 +1,43 @@
+
+    ----------------------------
+      URL = /
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"67c1b4845b9218ac1f320a3f","isProfilePicRemove":"false","lastName":"surAH","firstName":"suraj","email":"surah@yopmail.com","contact":"1154545754","countryCode":"1","businessName":"suraj","businessemail":"surAH@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"","city":"Jaipur","postalcode":"302029","country":"India","description":"","contactPersonName":"suraj","contactPersonPhoneNumber":"1256452457","contactPersonCountrycode":"1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MTE3NTkyMiwiZXhwIjoxNzcyNzMzNTIyLCJpc3MiOiJub29ubWFyIn0.kHN-is44gJyC4Ak3LCSo8tvVmn_PVhXVxznf6o-CVRA
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MTE3NTkyMiwiZXhwIjoxNzcyNzMzNTIyLCJpc3MiOiJub29ubWFyIn0.kHN-is44gJyC4Ak3LCSo8tvVmn_PVhXVxznf6o-CVRA
+      AT = exports.updateUser (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1104:9)
+      Message = Couldn't update user
+      Time = 05:33 PM
+    
+    ----------------------------
+      URL = /
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"67c1b4845b9218ac1f320a3f","isProfilePicRemove":"false","lastName":"surAH","firstName":"suraj","email":"surah@yopmail.com","contact":"1154545754","countryCode":"1","businessName":"suraj","businessemail":"surAH@yopmail.com","address1":"Jaipur International Airport (JAI), Airport Road, Sanganer, Jaipur, Rajasthan, India","address2":"","city":"Jaipur","postalcode":"302029","country":"India","description":"asdf","contactPersonName":"suraj","contactPersonPhoneNumber":"1256452457","contactPersonCountrycode":"1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MTE3NTkyMiwiZXhwIjoxNzcyNzMzNTIyLCJpc3MiOiJub29ubWFyIn0.kHN-is44gJyC4Ak3LCSo8tvVmn_PVhXVxznf6o-CVRA
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MTE3NTkyMiwiZXhwIjoxNzcyNzMzNTIyLCJpc3MiOiJub29ubWFyIn0.kHN-is44gJyC4Ak3LCSo8tvVmn_PVhXVxznf6o-CVRA
+      AT = exports.updateUser (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1106:9)
+      Message = Couldn't update user
+      Time = 05:35 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"67c1b4ab5b9218ac1f320a75","isProfilePicRemove":"false","lastName":"surAH","firstName":"suraj","email":"surah@yopmail.com","contact":"1154545754","countryCode":"1","hit":"admin"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MTE4MDY1MSwiZXhwIjoxNzcyNzM4MjUxLCJpc3MiOiJub29ubWFyIn0.pGWC08cGjl8GTAg3-t-d0RAmhXB1gLDl8Ji-6oH_dsU
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc0MTE4MDY1MSwiZXhwIjoxNzcyNzM4MjUxLCJpc3MiOiJub29ubWFyIn0.pGWC08cGjl8GTAg3-t-d0RAmhXB1gLDl8Ji-6oH_dsU
+      AT = exports.updateUserProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2923:9)
+      Message = Signing up failed #b
+      Time = 06:48 PM
+    

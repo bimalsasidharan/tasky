@@ -1,0 +1,169 @@
+
+    ----------------------------
+      URL = /provider/dashboard-details?key=weekly&startOfdate=2024-10-03&endOfDate=2024-10-03
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-10-03","endOfDate":"2024-10-03"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:33 AM
+    
+    ----------------------------
+      URL = /category-for-filter?language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:33 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=null&start_price=null&end_price=null&price_type=Hourly&sort_type=newest&job_type=&search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"null","start_price":"null","end_price":"null","price_type":"Hourly","sort_type":"newest","job_type":"","search":""}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:33 AM
+    
+    ----------------------------
+      URL = /provider/dashboard-graph-details?key=weekly&startOfdate=2024-10-03&endOfDate=2024-10-03
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-10-03","endOfDate":"2024-10-03"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:33 AM
+    
+    ----------------------------
+      URL = /category-for-filter?language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:35 AM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=null&start_price=null&end_price=null&price_type=Hourly&sort_type=newest&job_type=&search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"null","start_price":"null","end_price":"null","price_type":"Hourly","sort_type":"newest","job_type":"","search":""}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:35 AM
+    
+    ----------------------------
+      URL = /provider/dashboard-details?key=weekly&startOfdate=2024-10-03&endOfDate=2024-10-03
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-10-03","endOfDate":"2024-10-03"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:35 AM
+    
+    ----------------------------
+      URL = /provider/dashboard-graph-details?key=weekly&startOfdate=2024-10-03&endOfDate=2024-10-03
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"key":"weekly","startOfdate":"2024-10-03","endOfDate":"2024-10-03"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:50:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:35 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:94:7)
+      Message = Email or Password is incorrect
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:94:7)
+      Message = Email or Password is incorrect
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"Test@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:84:7)
+      Message = Your email is not registered with Tasky.
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /transaction/export?sortBy=&order=&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"sortBy":"","order":"","name":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:26 PM
+    

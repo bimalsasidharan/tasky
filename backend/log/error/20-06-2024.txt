@@ -1,0 +1,2731 @@
+
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:34 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:35 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:35 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:36 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODgwNDg3NywiZXhwIjoxNzUwMzYyNDc3LCJpc3MiOiJub29ubWFyIn0.o88bVEjmak-Cx0afycLrmlxWJUFXGPk8d2IKQDOkZx0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:36 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=10&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=provider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"10","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"provider"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:37 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=provider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"provider"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:37 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=10&sortBy=createdAt&order=desc&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"10","sortBy":"createdAt","order":"desc","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:37 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&contact=&isActive=&firstName=&lastName=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=customer
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","contact":"","isActive":"","firstName":"","lastName":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"customer"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:37 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yomail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 10:39 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=10&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=provider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"10","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"provider"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:39 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=provider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"provider"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:39 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:40 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:40 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=10&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=provider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"10","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"provider"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:40 AM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-06-21&role=provider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-06-21","role":"provider"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 10:40 AM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:41 AM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:41 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 11:05 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 11:05 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 11:06 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 11:06 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:23 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzI3LCJpc0FkbWluIjp0cnVlLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3MTg3MTAxNDcsImV4cCI6MTcxODc5NjU0N30.bJuNlK5uLxWK4sfHC_oSnMXcpRF8AYwErjZwRSoQlHY
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:07 PM
+    
+    ----------------------------
+      URL = /all-prefix/Site
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"prefix":"Site"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg2ODA4NCwiZXhwIjoxNzUwNDI1Njg0LCJpc3MiOiJub29ubWFyIn0.lF3mMKh-7j-ho8sbi2u_86-Wv_7TFKqknGRna5A2SB0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:55 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNkOGQxODYyNmJkYTQ2NmJlYjUxYiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjgxNzcsImV4cCI6MTc1MDQyNTc3NywiaXNzIjoibm9vbm1hciJ9.jOIDQ0-ubonpE5G4mWsKAhMXdYl6XseAfZziK8rbtT8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:56 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:56 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:57 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:58 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNkOGQxODYyNmJkYTQ2NmJlYjUxYiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjgxNzcsImV4cCI6MTc1MDQyNTc3NywiaXNzIjoibm9vbm1hciJ9.jOIDQ0-ubonpE5G4mWsKAhMXdYl6XseAfZziK8rbtT8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:58 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:00 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNkOGQxODYyNmJkYTQ2NmJlYjUxYiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjgxNzcsImV4cCI6MTc1MDQyNTc3NywiaXNzIjoibm9vbm1hciJ9.jOIDQ0-ubonpE5G4mWsKAhMXdYl6XseAfZziK8rbtT8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:00 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNkOGQxODYyNmJkYTQ2NmJlYjUxYiIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjgxNzcsImV4cCI6MTc1MDQyNTc3NywiaXNzIjoibm9vbm1hciJ9.jOIDQ0-ubonpE5G4mWsKAhMXdYl6XseAfZziK8rbtT8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:00 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:00 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:01 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:01 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:01 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:06 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:09 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:10 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:11 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:11 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:12 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:12 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:12 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:13 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NTViYmVhYzVlZjY0NzhjOWFiMjk5MSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NjU4ODcsImV4cCI6MTc1MDQyMzQ4NywiaXNzIjoibm9vbm1hciJ9.8xLLD1gMBNC6pEgeLx-xlPSdw-lVUxkkRY1o5LNmaL8
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:13 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:28 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:29 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:30 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:30 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 01:31 PM
+    
+    ----------------------------
+      URL = /verify-contact
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"userId":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNlM2E3OGM2ZDIwOGI0OWVjMTRhNyIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzA5NTEsImV4cCI6MTc1MDQyODU1MSwiaXNzIjoibm9vbm1hciJ9.8xI0Fmjb77WqQG9MglhLXNcdcaKtxXopZJpXgXvvxEI","otp":"4566"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.verifyContact (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1473:7)
+      Message = Something went wrong #a
+      Time = 01:39 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 02:13 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 02:14 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:27 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:28 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:38 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:39 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:40 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:40 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:48 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:50 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:52 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:52 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 02:58 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:00 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:01 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzYwNDcsImV4cCI6MTc1MDQzMzY0NywiaXNzIjoibm9vbm1hciJ9.0jrSmweRUhO-pb28KC1CcSsJKMhjcUG7t4QtBOOM4NM
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzYwNDcsImV4cCI6MTc1MDQzMzY0NywiaXNzIjoibm9vbm1hciJ9.0jrSmweRUhO-pb28KC1CcSsJKMhjcUG7t4QtBOOM4NM
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:04 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzYwNDcsImV4cCI6MTc1MDQzMzY0NywiaXNzIjoibm9vbm1hciJ9.0jrSmweRUhO-pb28KC1CcSsJKMhjcUG7t4QtBOOM4NM
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzYwNDcsImV4cCI6MTc1MDQzMzY0NywiaXNzIjoibm9vbm1hciJ9.0jrSmweRUhO-pb28KC1CcSsJKMhjcUG7t4QtBOOM4NM
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 03:05 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = 6673f679cd84408958a70f49
+      isAdmin = false
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzYxOTEsImV4cCI6MTc1MDQzMzc5MSwiaXNzIjoibm9vbm1hciJ9.jU7khMDfkYOWyTPWphlp4G_UFTHkgAsplTDVWO64GOg
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzYxOTEsImV4cCI6MTc1MDQzMzc5MSwiaXNzIjoibm9vbm1hciJ9.jU7khMDfkYOWyTPWphlp4G_UFTHkgAsplTDVWO64GOg
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:107:9)
+      Message = Login again to perform actions.
+      Time = 03:07 PM
+    
+    ----------------------------
+      URL = /forgot-password
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.forgotPassword (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1039:9)
+      Message = User has been blocked. Please contact admin.
+      Time = 03:07 PM
+    
+    ----------------------------
+      URL = /forgot-password
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.forgotPassword (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1039:9)
+      Message = User has been blocked. Please contact admin.
+      Time = 03:08 PM
+    
+    ----------------------------
+      URL = /forgot-password
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.forgotPassword (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1039:9)
+      Message = User has been blocked. Please contact admin.
+      Time = 03:09 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNiNTdlNTQwNDI4MzA1MDRmYWM4NCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NTkxMzQsImV4cCI6MTc1MDQxNjczNCwiaXNzIjoibm9vbm1hciJ9.UitC40V-_cwWtdhHa3dpgHKkIijOIq38BKY4isv__fU
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:09 PM
+    
+    ----------------------------
+      URL = /forgot-password
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.forgotPassword (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1039:9)
+      Message = User has been blocked. Please contact admin.
+      Time = 03:10 PM
+    
+    ----------------------------
+      URL = /forgot-password
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.forgotPassword (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1039:9)
+      Message = User has been blocked. Please contact admin.
+      Time = 03:10 PM
+    
+    ----------------------------
+      URL = /forgot-password
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"ninydor@yopmail.com"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.forgotPassword (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1051:9)
+      Message = Your account been blocked. Please contact admin.
+      Time = 03:11 PM
+    
+    ----------------------------
+      URL = /update-password
+      Method = PUT
+      userId = undefined
+      isAdmin = undefined
+      Body = {"oldPassword":"System@123","newPassword":"System@123","confirmPassword":"System@123"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/userAuth.js:63:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:24 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:24 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:25 PM
+    
+    ----------------------------
+      URL = /update-password
+      Method = PUT
+      userId = undefined
+      isAdmin = undefined
+      Body = {"oldPassword":"System@123","newPassword":"System@123","confirmPassword":"System@123"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/userAuth.js:63:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:26 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:33 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:33 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:35 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:35 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:35 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:35 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NzNmNjc5Y2Q4NDQwODk1OGE3MGY0OSIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3MTg4NzY3MDksImV4cCI6MTc1MDQzNDMwOSwiaXNzIjoibm9vbm1hciJ9.HSixW8zOt16smnTbk1vRw5iccfrkzLJzrzJnJ1q6hsQ
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 03:35 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 03:37 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 03:40 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"SYstem@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 03:57 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"SYstem@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:90:7)
+      Message = Email or Password is incorrect
+      Time = 03:57 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"SYstem@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 03:58 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"SYstem@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:90:7)
+      Message = Email or Password is incorrect
+      Time = 03:58 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 05:05 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"undefined","contactPersonCountrycode":"undefined"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:109:9)
+      Message = Could not create user.
+      Time = 05:07 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"undefined","contactPersonCountrycode":"undefined"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:110:9)
+      Message = Could not create user.
+      Time = 05:08 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"","contactPersonCountrycode":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:110:9)
+      Message = Could not create user.
+      Time = 05:09 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:110:9)
+      Message = Could not create user.
+      Time = 05:09 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:110:9)
+      Message = Could not create user.
+      Time = 05:10 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:111:9)
+      Message = Could not create user.
+      Time = 05:10 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:9)
+      Message = Could not create user.
+      Time = 05:11 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:9)
+      Message = Could not create user.
+      Time = 05:11 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:9)
+      Message = Could not create user.
+      Time = 05:11 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:9)
+      Message = Could not create user.
+      Time = 05:12 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:12 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:12 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:12 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":"","contactPersonPhoneNumber":"null","contactPersonCountrycode":"null"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:112:9)
+      Message = Could not create user.
+      Time = 05:13 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:15 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:16 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:16 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:17 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:113:9)
+      Message = Could not create user.
+      Time = 05:17 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:124:9)
+      Message = Could not create user.
+      Time = 05:18 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:124:9)
+      Message = Could not create user.
+      Time = 05:18 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:125:9)
+      Message = Could not create user.
+      Time = 05:19 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:125:9)
+      Message = Could not create user.
+      Time = 05:20 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:125:9)
+      Message = Could not create user.
+      Time = 05:20 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:125:9)
+      Message = Could not create user.
+      Time = 05:20 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:125:9)
+      Message = Could not create user.
+      Time = 05:21 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"test","firstName":"test","email":"test@mailinator.com","contact":"12312312","countryCode":"1","businessName":"","businessemail":"","businessaddress":"","city":"","postalcode":"","country":"","description":"","contactPersonName":""}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4MzA0NCwiZXhwIjoxNzUwNDQwNjQ0LCJpc3MiOiJub29ubWFyIn0.ZkJOFHAmA70YnZGyk5b0xnZXWFYrXF6WWXNcvpjYjOI
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:125:9)
+      Message = Could not create user.
+      Time = 05:21 PM
+    
+    ----------------------------
+      URL = /contactus
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"name":"Flexible Timing Offers","email":"suraj@yopmail.com","subject":"test6 tenancy","message":"sfsfsdfd","CaptchaValue":true}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.contactUs (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/contactUs.js:144:7)
+      Message = Could not create contactus
+      Time = 05:52 PM
+    
+    ----------------------------
+      URL = /contactus
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"name":"Flexible Timing Offers","email":"suraj@yopmail.com","subject":"test6 tenancy","message":"sfsfsdfd","CaptchaValue":true}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.contactUs (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/contactUs.js:145:7)
+      Message = Could not create contactus
+      Time = 05:54 PM
+    
+    ----------------------------
+      URL = /contactus
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"name":"Flexible Timing Offers","email":"suraj@yopmail.com","subject":"test6 tenancy","message":"sfsfsdfd","CaptchaValue":true}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.contactUs (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/contactUs.js:145:7)
+      Message = Could not create contactus
+      Time = 05:56 PM
+    
+    ----------------------------
+      URL = /contactus
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"name":"Flexible Timing Offers","email":"suraj@yopmail.com","subject":"test6 tenancy","message":"sfsfsdfd","CaptchaValue":true}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.contactUs (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/contactUs.js:145:7)
+      Message = Could not create contactus
+      Time = 05:58 PM
+    
+    ----------------------------
+      URL = /create?role=provider
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Test Provider","firstName":"Test Provider","email":"testprovider11@mailinator.com","contact":"21321312312","countryCode":"213","businessName":"Business","businessemail":"testbusiness11@mailinator.com","businessaddress":"test","city":"Jaipur","postalcode":"302002","country":"India","description":"test about","contactPersonName":"Neha","contactPersonPhoneNumber":"13432432432","contactPersonCountrycode":"1","password":"System@123","role":"provider"}
+      Query = {"role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4NjY0NywiZXhwIjoxNzUwNDQ0MjQ3LCJpc3MiOiJub29ubWFyIn0.hohujHBmVhoFQ7YSN0jK6CFq238zPNsHcidNmZTaOn8
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4NjY0NywiZXhwIjoxNzUwNDQ0MjQ3LCJpc3MiOiJub29ubWFyIn0.hohujHBmVhoFQ7YSN0jK6CFq238zPNsHcidNmZTaOn8
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:68:7)
+      Message = User email already exits.
+      Time = 06:02 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 06:03 PM
+    
+    ----------------------------
+      URL = /create
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Gupta","firstName":"Naina","email":"testcustomer11@mailinator.com","contact":"234234324234","password":"System@123","countryCode":"1","role":"customer"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4Njk1OSwiZXhwIjoxNzUwNDQ0NTU5LCJpc3MiOiJub29ubWFyIn0.DIb4aoAwSpRDDkxMAGgFRRCZmNR-LzQq7RnusraS9bY
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4Njk1OSwiZXhwIjoxNzUwNDQ0NTU5LCJpc3MiOiJub29ubWFyIn0.DIb4aoAwSpRDDkxMAGgFRRCZmNR-LzQq7RnusraS9bY
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:68:7)
+      Message = User email already exits.
+      Time = 06:06 PM
+    
+    ----------------------------
+      URL = /create
+      Method = POST
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"lastName":"Gupta","firstName":"Naina","email":"testcustomer11@mailinator.com","contact":"234324324324","password":"System@123","countryCode":"1","role":"customer"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4NzA1MCwiZXhwIjoxNzUwNDQ0NjUwLCJpc3MiOiJub29ubWFyIn0.QNzBVGBJEyE_jAEKuFjeV4zkVawVfML_WUBzVNnHlf4
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4NzA1MCwiZXhwIjoxNzUwNDQ0NjUwLCJpc3MiOiJub29ubWFyIn0.QNzBVGBJEyE_jAEKuFjeV4zkVawVfML_WUBzVNnHlf4
+      AT = exports.create (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:68:7)
+      Message = User email already exits.
+      Time = 06:07 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3MTg5NzE1NTMsImlhdCI6MTcxODg4NTE1MywiZW1haWwiOiJhZG1pbkBnZHMuY29tIn0.1bTyge3LfGI606mCpH_MydSsI_PxI6S9VNEyYLwanl0
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 06:19 PM
+    
+    ----------------------------
+      URL = /contactus
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"name":"Flexible Timing Offers","email":"suraj@yopmail.com","subject":"test6 tenancy","message":"sfsfsdfd","CaptchaValue":true}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.contactUs (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/contactUs.js:192:7)
+      Message = Could not create contactus
+      Time = 06:20 PM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /all-prefix/Site
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"prefix":"Site"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /latest
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4OTcyNywiZXhwIjoxNzUwNDQ3MzI3LCJpc3MiOiJub29ubWFyIn0.cHLP1PVSVPnxBTivLm4oCrOjGJz_Vhv16j4mq4gdDAM
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 06:53 PM
+    
+    ----------------------------
+      URL = /graph?by=date
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"by":"date"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcxODg4OTcyNywiZXhwIjoxNzUwNDQ3MzI3LCJpc3MiOiJub29ubWFyIn0.cHLP1PVSVPnxBTivLm4oCrOjGJz_Vhv16j4mq4gdDAM
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:64:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 06:53 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1751:9)
+      Message = Customer doesn't exist.
+      Time = 06:53 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1751:9)
+      Message = Customer doesn't exist.
+      Time = 06:53 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1753:9)
+      Message = Customer doesn't exist.
+      Time = 06:54 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1753:9)
+      Message = Customer doesn't exist.
+      Time = 06:55 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:56 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:56 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:56 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:56 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:57 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:57 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:57 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:57 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1754:9)
+      Message = Customer doesn't exist.
+      Time = 06:58 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:01 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:01 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:01 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:02 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:03 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1822:11)
+      Message = Signing up failed #b
+      Time = 07:08 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1822:11)
+      Message = Signing up failed #b
+      Time = 07:08 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1822:11)
+      Message = Signing up failed #b
+      Time = 07:08 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1822:11)
+      Message = Signing up failed #b
+      Time = 07:11 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1764:9)
+      Message = Customer doesn't exist.
+      Time = 07:11 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1764:9)
+      Message = Customer doesn't exist.
+      Time = 07:15 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1820:11)
+      Message = Signing up failed #b
+      Time = 07:15 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1764:9)
+      Message = Customer doesn't exist.
+      Time = 07:16 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:17 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:17 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1766:9)
+      Message = Customer doesn't exist.
+      Time = 07:17 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1763:9)
+      Message = Customer doesn't exist.
+      Time = 07:18 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1763:9)
+      Message = Customer doesn't exist.
+      Time = 07:21 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1763:9)
+      Message = Customer doesn't exist.
+      Time = 07:21 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1819:11)
+      Message = Signing up failed #b
+      Time = 07:26 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1763:9)
+      Message = Customer doesn't exist.
+      Time = 07:27 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1819:11)
+      Message = Signing up failed #b
+      Time = 07:36 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1819:11)
+      Message = Signing up failed #b
+      Time = 07:37 PM
+    
+    ----------------------------
+      URL = /oauth/google
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.googleLogin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:1819:11)
+      Message = Signing up failed #b
+      Time = 07:37 PM
+    

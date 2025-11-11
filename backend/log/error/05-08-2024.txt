@@ -1,0 +1,225 @@
+
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzNzU5NiwiZXhwIjoxNzU0Mzk1MTk2LCJpc3MiOiJub29ubWFyIn0.joG8YbCob03Cq3v6IDDAH4dsdAHWuMEZfPzfTtGWxbw
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzNzU5NiwiZXhwIjoxNzU0Mzk1MTk2LCJpc3MiOiJub29ubWFyIn0.joG8YbCob03Cq3v6IDDAH4dsdAHWuMEZfPzfTtGWxbw
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzNzU5NiwiZXhwIjoxNzU0Mzk1MTk2LCJpc3MiOiJub29ubWFyIn0.joG8YbCob03Cq3v6IDDAH4dsdAHWuMEZfPzfTtGWxbw
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzNzU5NiwiZXhwIjoxNzU0Mzk1MTk2LCJpc3MiOiJub29ubWFyIn0.joG8YbCob03Cq3v6IDDAH4dsdAHWuMEZfPzfTtGWxbw
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzNzU5NiwiZXhwIjoxNzU0Mzk1MTk2LCJpc3MiOiJub29ubWFyIn0.joG8YbCob03Cq3v6IDDAH4dsdAHWuMEZfPzfTtGWxbw
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:34 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzNzU5NiwiZXhwIjoxNzU0Mzk1MTk2LCJpc3MiOiJub29ubWFyIn0.joG8YbCob03Cq3v6IDDAH4dsdAHWuMEZfPzfTtGWxbw
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:40 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzODQ4MCwiZXhwIjoxNzU0Mzk2MDgwLCJpc3MiOiJub29ubWFyIn0.57XJnEfHcbXcjEXTcMXvkJ8LfYh-q3gwbgLfRa_jhS0
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:44 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzODQ4MCwiZXhwIjoxNzU0Mzk2MDgwLCJpc3MiOiJub29ubWFyIn0.57XJnEfHcbXcjEXTcMXvkJ8LfYh-q3gwbgLfRa_jhS0
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzODQ4MCwiZXhwIjoxNzU0Mzk2MDgwLCJpc3MiOiJub29ubWFyIn0.57XJnEfHcbXcjEXTcMXvkJ8LfYh-q3gwbgLfRa_jhS0
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:45 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzODQ4MCwiZXhwIjoxNzU0Mzk2MDgwLCJpc3MiOiJub29ubWFyIn0.57XJnEfHcbXcjEXTcMXvkJ8LfYh-q3gwbgLfRa_jhS0
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:51 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzODQ4MCwiZXhwIjoxNzU0Mzk2MDgwLCJpc3MiOiJub29ubWFyIn0.57XJnEfHcbXcjEXTcMXvkJ8LfYh-q3gwbgLfRa_jhS0
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:51 AM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMjgzODQ4MCwiZXhwIjoxNzU0Mzk2MDgwLCJpc3MiOiJub29ubWFyIn0.57XJnEfHcbXcjEXTcMXvkJ8LfYh-q3gwbgLfRa_jhS0
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:277:7)
+      Message = Could not fetch cms
+      Time = 11:51 AM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 02:29 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@gmail.com","password":"Qwerty@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:80:7)
+      Message = Your email is not registered with Tasky.
+      Time = 02:30 PM
+    
+    ----------------------------
+      URL = /login
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {"email":"owebest01@yopmail.com","password":"System@123"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.login (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/admin.js:90:7)
+      Message = Email or Password is incorrect
+      Time = 03:51 PM
+    
+    ----------------------------
+      URL = /create-review
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:14 PM
+    

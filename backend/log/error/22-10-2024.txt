@@ -1,0 +1,71 @@
+
+    ----------------------------
+      URL = /planinfo/allSubscriberTakePlan?page=1&type=promotion&per_page=10&sortBy=createdAt&order=desc&name=&email=&phone=%20&current_status=%20&active_on=&renew_on=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","type":"promotion","per_page":"10","sortBy":"createdAt","order":"desc","name":"","email":"","phone":" ","current_status":" ","active_on":"","renew_on":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:50 AM
+    
+    ----------------------------
+      URL = /planinfo/allSubscriberTakePlan?page=1&type=promotion&per_page=10&sortBy=createdAt&order=desc&name=&email=&phone=%20&current_status=%20&active_on=&renew_on=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","type":"promotion","per_page":"10","sortBy":"createdAt","order":"desc","name":"","email":"","phone":" ","current_status":" ","active_on":"","renew_on":""}
+      Params = {}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyOTU3NDQ0NSwiZXhwIjoxNzYxMTMyMDQ1LCJpc3MiOiJub29ubWFyIn0.teGVVFyjuBsNETQ1PT4NxZrcCOffTCw7w31wwlKPg2M
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:25:7)
+      Message = Request Failed!
+      Time = 10:51 AM
+    
+    ----------------------------
+      URL = /get-all-earnings?page=1&limit=8&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8","language":"en"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:44 PM
+    
+    ----------------------------
+      URL = /category-for-filter?language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 06:24 PM
+    
+    ----------------------------
+      URL = /get-job-for-provider?limit=8&page=1&language=en&category_id=&subcategory_id=&date=null&start_price=null&end_price=null&price_type=Hourly&expierence_type=&sort_type=newest&job_type=in_process&search=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"8","page":"1","language":"en","category_id":"","subcategory_id":"","date":"null","start_price":"null","end_price":"null","price_type":"Hourly","expierence_type":"","sort_type":"newest","job_type":"in_process","search":""}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 06:24 PM
+    

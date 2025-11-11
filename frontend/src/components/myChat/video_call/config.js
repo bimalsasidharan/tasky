@@ -1,0 +1,21 @@
+export const config = {
+  uid: 0,
+  appId: process.env.NEXT_PUBLIC_AGHORA_APPID,
+  channelName: "vid_call",
+  rtcToken:
+    "007eJxTYJC5ktLhscHhXMw85zk/5JrtjEwPn9gQLWb33+fHH2cvKQ4FhrQ0k1SLRBPLxMREUxNjEwNLM8tkQ2PjNHNLSwsLQwtD5WU86Q2BjAz9ymUsjAwQCOKzMhSXFiVmMTAAAAabHZU=",
+  serverUrl: "",
+  proxyUrl: "http://localhost:8080/",
+  tokenExpiryTime: 0,
+  appCertificate: process.env.NEXT_PUBLIC_AGHORA_CERTIFICATE,
+  encryptionMode: "",
+  salt: "",
+  encryptionKey: "",
+  destChannelName: "",
+  destChannelToken: "",
+  destUID: 2,
+  secondChannel: "",
+  secondChannelToken: "",
+  secondChannelUID: 2,
+  selectedProduct: "rtc",
+};

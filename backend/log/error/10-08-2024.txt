@@ -1,0 +1,183 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3MjMyNjgwMjAsImlhdCI6MTcyMzE4MTYyMCwiZW1haWwiOiJhZG1pbkBvYmRiLmNvbSJ9.rGnBHQ3Q0nFm9rFgvZEwiKoj1bW3opTY8yKXIrGy26c
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 10:33 AM
+    
+    ----------------------------
+      URL = /all?page=1&perPage=10&sortBy=created_at&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"created_at","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3MDc5OCwiZXhwIjoxNzU0ODI4Mzk4LCJpc3MiOiJub29ubWFyIn0._N2CoHxDRC_r2FIJWo17MWVJWk3ksvsedO6ryjWYuKE
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3MDc5OCwiZXhwIjoxNzU0ODI4Mzk4LCJpc3MiOiJub29ubWFyIn0._N2CoHxDRC_r2FIJWo17MWVJWk3ksvsedO6ryjWYuKE
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notificationTemplate.js:132:7)
+      Message = Could not fetch email templates
+      Time = 12:56 PM
+    
+    ----------------------------
+      URL = /all?page=1&perPage=10&sortBy=created_at&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"created_at","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3MDc5OCwiZXhwIjoxNzU0ODI4Mzk4LCJpc3MiOiJub29ubWFyIn0._N2CoHxDRC_r2FIJWo17MWVJWk3ksvsedO6ryjWYuKE
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3MDc5OCwiZXhwIjoxNzU0ODI4Mzk4LCJpc3MiOiJub29ubWFyIn0._N2CoHxDRC_r2FIJWo17MWVJWk3ksvsedO6ryjWYuKE
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notificationTemplate.js:135:7)
+      Message = Could not fetch email templates
+      Time = 01:06 PM
+    
+    ----------------------------
+      URL = /all?page=1&perPage=10&sortBy=created_at&order=desc&title=&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"created_at","order":"desc","title":"","name":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 01:06 PM
+    
+    ----------------------------
+      URL = /all?page=1&perPage=10&sortBy=created_at&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"created_at","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTQwOCwiZXhwIjoxNzU0ODMzMDA4LCJpc3MiOiJub29ubWFyIn0.8hyVFVkxv9ynk1wVOljX209K61A2Sq5A4pi38aHkCiQ
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTQwOCwiZXhwIjoxNzU0ODMzMDA4LCJpc3MiOiJub29ubWFyIn0.8hyVFVkxv9ynk1wVOljX209K61A2Sq5A4pi38aHkCiQ
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notificationTemplate.js:135:7)
+      Message = Could not fetch email templates
+      Time = 01:06 PM
+    
+    ----------------------------
+      URL = /all?page=1&perPage=10&sortBy=created_at&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"created_at","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notificationTemplate.js:135:7)
+      Message = Could not fetch email templates
+      Time = 01:06 PM
+    
+    ----------------------------
+      URL = /undefined
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {}
+      Params = {"id":"undefined"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTcwMywiZXhwIjoxNzU0ODMzMzAzLCJpc3MiOiJub29ubWFyIn0.RemsM18ewfgw1agvFATquda4oAc-jfHYmDwa1VWYxpU
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTcwMywiZXhwIjoxNzU0ODMzMzAzLCJpc3MiOiJub29ubWFyIn0.RemsM18ewfgw1agvFATquda4oAc-jfHYmDwa1VWYxpU
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notificationTemplate.js:191:7)
+      Message = Could not fetch notification template
+      Time = 01:11 PM
+    
+    ----------------------------
+      URL = /66b7158d96e56217abfb4ca4
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"66b7158d96e56217abfb4ca4"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 01:12 PM
+    
+    ----------------------------
+      URL = /66b7158d96e56217abfb4ca4
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {}
+      Params = {"id":"66b7158d96e56217abfb4ca4"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notificationTemplate.js:192:7)
+      Message = Could not fetch notification template
+      Time = 01:17 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 05:44 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI5NjA2NiwiZXhwIjoxNzU0ODUzNjY2LCJpc3MiOiJub29ubWFyIn0.pohmk6WxVGMTJGoPgyJGLsKxYbjUC0hee2aw4VzxBrI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI5NjA2NiwiZXhwIjoxNzU0ODUzNjY2LCJpc3MiOiJub29ubWFyIn0.pohmk6WxVGMTJGoPgyJGLsKxYbjUC0hee2aw4VzxBrI
+      AT = exports.getAllNotification_forAdmin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notification.js:139:7)
+      Message = Could not fetch email templates
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = exports.getAllNotification_forAdmin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notification.js:139:7)
+      Message = Could not fetch email templates
+      Time = 06:51 PM
+    
+    ----------------------------
+      URL = /get/all-notification?page=1&perPage=10&sortBy=createdAt&order=desc&title=&name=
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","perPage":"10","sortBy":"createdAt","order":"desc","title":"","name":""}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTcyMzI3NTM3NiwiZXhwIjoxNzU0ODMyOTc2LCJpc3MiOiJub29ubWFyIn0.Sg-NHSAV0jn9DSD-ioIz_rHUCna-cwgk4dCLsy2yW8Q
+      AT = exports.getAllNotification_forAdmin (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/notification.js:140:7)
+      Message = Could not fetch email templates
+      Time = 06:52 PM
+    

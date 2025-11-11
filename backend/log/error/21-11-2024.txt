@@ -1,0 +1,43 @@
+
+    ----------------------------
+      URL = /get/all/promotion-plan?page=promotion%20days&per_page=desc&sortBy=createdAt&order=asc&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"promotion days","per_page":"desc","sortBy":"createdAt","order":"asc","name":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:28 AM
+    
+    ----------------------------
+      URL = /get/all/promotion-plan?page=promotion%20days&per_page=desc&sortBy=createdAt&order=asc&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"promotion days","per_page":"desc","sortBy":"createdAt","order":"asc","name":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:28 AM
+    
+    ----------------------------
+      URL = /get/all/promotion-plan?page=promotion%20days&per_page=desc&sortBy=createdAt&order=asc&name=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"promotion days","per_page":"desc","sortBy":"createdAt","order":"asc","name":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/adminAuth.js:14:7)
+      Message = Request Failed!
+      Time = 10:33 AM
+    

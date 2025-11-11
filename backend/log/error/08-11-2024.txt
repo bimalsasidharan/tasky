@@ -1,0 +1,393 @@
+
+    ----------------------------
+      URL = /all-payouts?limit=5&page=1&language=en&start_date=&end_date=&in_voice_id=&total_orders=&total_amount=&status=
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"5","page":"1","language":"en","start_date":"","end_date":"","in_voice_id":"","total_orders":"","total_amount":"","status":""}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 01:18 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider/add
+      Method = POST
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:49 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:13 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:13 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:14 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:14 PM
+    
+    ----------------------------
+      URL = /sub-servicprovide
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovide"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:15 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:15 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:17 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:17 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=%20%20%20%20%20%20%20%20&lastName=&email=%20%20%20%20%20%20%20%20&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"        ","lastName":"","email":"        ","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:22 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=%20%20%20%20%20%20%20%20&lastName=&email=%20%20%20%20%20%20%20%20&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"        ","lastName":"","email":"        ","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:22 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=%20%20%20%20%20%20%20%20&lastName=&email=%20%20%20%20%20%20%20%20&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"        ","lastName":"","email":"        ","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:23 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=&lastName=&email=&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"","lastName":"","email":"","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:24 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=&lastName=&email=&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"","lastName":"","email":"","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:24 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=&lastName=&email=&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"","lastName":"","email":"","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:24 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=&lastName=&email=&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"","lastName":"","email":"","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:26 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?firstName=&lastName=&email=&contact=&limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"firstName":"","lastName":"","email":"","contact":"","limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:26 PM
+    
+    ----------------------------
+      URL = /sub-servicprovide?page=1&limit=10
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"10"}
+      Params = {"id":"sub-servicprovide"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:27 PM
+    
+    ----------------------------
+      URL = /sub-servicprovide?page=1&limit=10
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"10"}
+      Params = {"id":"sub-servicprovide"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:28 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?page=1&limit=10
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"10"}
+      Params = {"id":"sub-servicprovider"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:29 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider/get-all?page=1&limit=10
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"10"}
+      Params = {"id":"get-all"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 05:30 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:31 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:31 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNTY3NDcsImV4cCI6MTc2MjYxNDM0NywiaXNzIjoibm9vbm1hciJ9.t0K9e7-5-wcyI6g75DCr0uaE0CZ0U7rpke0QlUJ8Kpg
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:31 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider?limit=4&page=1
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"limit":"4","page":"1"}
+      Params = {"id":"sub-servicprovider"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzEwNDM2OTEsImV4cCI6MTc2MjYwMTI5MSwiaXNzIjoibm9vbm1hciJ9.ul7-rkG5czVGtx-WJSpbuwNQMkNu8CxetBQGOz_W8tY
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 05:31 PM
+    
+    ----------------------------
+      URL = /sub-servicprovide
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"sub-servicprovide"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 06:53 PM
+    
+    ----------------------------
+      URL = /sub-servicprovider/jhk
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"jhk"}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 06:53 PM
+    

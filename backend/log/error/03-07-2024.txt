@@ -1,0 +1,71 @@
+
+    ----------------------------
+      URL = /
+      Method = DELETE
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"6685296b64eab92006a5bd4a"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.deleteCategory (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/category/category.js:242:7)
+      Message = Could not delete category
+      Time = 04:08 PM
+    
+    ----------------------------
+      URL = /
+      Method = DELETE
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"66852a497d2bbdca665dc215"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.deleteCategory (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/category/category.js:242:7)
+      Message = Could not delete category
+      Time = 04:09 PM
+    
+    ----------------------------
+      URL = /
+      Method = DELETE
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"6666e46821e5ea1a0f73f8d8"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.deleteCategory (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/category/category.js:242:7)
+      Message = Could not delete category
+      Time = 04:10 PM
+    
+    ----------------------------
+      URL = /
+      Method = DELETE
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"6666e46821e5ea1a0f73f8d8"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.deleteCategory (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/category/category.js:242:7)
+      Message = Could not delete category
+      Time = 04:10 PM
+    
+    ----------------------------
+      URL = /
+      Method = DELETE
+      userId = undefined
+      isAdmin = undefined
+      Body = {"id":"6666e46821e5ea1a0f73f8d8"}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = exports.deleteCategory (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/category/category.js:243:7)
+      Message = Could not delete category
+      Time = 04:11 PM
+    

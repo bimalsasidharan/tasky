@@ -1,0 +1,45 @@
+// products
+{
+    name: ProductName,
+    barCode: BarCode,
+    hsCode: leave blank,
+    categoryId: DefaultCategoryId,
+    categoryName: DefaultCategoryName, // not needed
+    brandId: BrandId, // use BrandName to find it if present,
+    customId: generate //
+    unitId: StockUnit by name
+    buyingPrice: BuyingPrice,
+    buyingPriceCurrency: Currency,
+    : SellingPrice,
+    height: Height,
+    weight: Weight,
+    width:  Width,
+    media: ImageUrls,
+    coverImage: ImageUrl // need to transform according to our website,
+    featureTitle: ProductName,
+}
+
+// brands -> done
+
+// categories -> done (246)
+
+// vendors/ suppliers
+{
+    businessName: StoreName,
+    businessCountry: ,
+    businessEmail: Email,
+    businessContact: Tel,
+    productCategories: needed//,
+    serveCountries: needed//,
+    currency: needed//,
+    language: needed//,
+    businessDoc: needed//,
+    contact: Tel,
+    address: Address,
+}
+
+// units
+
+// varients
+
+// specifications

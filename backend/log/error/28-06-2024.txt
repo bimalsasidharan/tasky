@@ -1,0 +1,253 @@
+
+    ----------------------------
+      URL = /get-site-content
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {"image":"image","payload":[{"language_Id":"en","text":"hy"},{"language_Id":"ar","text":"hy ar"}]}
+      Query = {}
+      Params = {"id":"get-site-content"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:656:7)
+      Message = Could not fetch user's data
+      Time = 11:36 AM
+    
+    ----------------------------
+      URL = /get-site-content
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {"image":"image","payload":[{"language_Id":"en","text":"hy"},{"language_Id":"ar","text":"hy ar"}]}
+      Query = {}
+      Params = {"id":"get-site-content"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:656:7)
+      Message = Could not fetch user's data
+      Time = 11:36 AM
+    
+    ----------------------------
+      URL = /front/terms-%26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-&-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:40 PM
+    
+    ----------------------------
+      URL = /front/terms-%26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-&-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:40 PM
+    
+    ----------------------------
+      URL = /front/terms-%26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-&-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:40 PM
+    
+    ----------------------------
+      URL = /front/terms-%26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-&-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:44 PM
+    
+    ----------------------------
+      URL = /front/terms26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms26-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:44 PM
+    
+    ----------------------------
+      URL = /front/terms-26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-26-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:44 PM
+    
+    ----------------------------
+      URL = /front/terms-26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-26-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:45 PM
+    
+    ----------------------------
+      URL = /front/terms&conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms&conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:45 PM
+    
+    ----------------------------
+      URL = /front/terms&conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms&conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:53 PM
+    
+    ----------------------------
+      URL = /front/terms&conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms&conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:53 PM
+    
+    ----------------------------
+      URL = /front/privacy-policy
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"privacy-policy"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:53 PM
+    
+    ----------------------------
+      URL = /front/privacy-policy
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"privacy-policy"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:524:7)
+      Message = Could not fetch cms
+      Time = 12:53 PM
+    
+    ----------------------------
+      URL = /front/privacy-policy
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"privacy-policy"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:525:7)
+      Message = Could not fetch cms
+      Time = 12:54 PM
+    
+    ----------------------------
+      URL = /front/terms-26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-26-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:526:7)
+      Message = Could not fetch cms
+      Time = 12:55 PM
+    
+    ----------------------------
+      URL = /front/terms-26-conditions
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"slug":"terms-26-conditions"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getBySlugForFrontend (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/cms.js:526:7)
+      Message = Could not fetch cms
+      Time = 12:55 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTkxLCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzE5NTY5MzA5fQ.ZSRy2vAk7qvmsztpSExGeWBOV9jXNgQ8e1lf6AJPWDc
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 06:59 PM
+    

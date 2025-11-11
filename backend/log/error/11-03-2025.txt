@@ -1,0 +1,15 @@
+
+    ----------------------------
+      URL = /get-single-job-for-provider?id=66aa358e8560e33139559c8c&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"id":"66aa358e8560e33139559c8c","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 04:46 PM
+    

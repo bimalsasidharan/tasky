@@ -1,0 +1,631 @@
+
+    ----------------------------
+      URL = /all_accounts/bank-account
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:30 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:20 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:20 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:23 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = undefined
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:25 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:25 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:26 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:27 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:29 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:29 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:29 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:30 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:32 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:34 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:34 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:34 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get-all-earnings
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-earnings"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get-all-earnings
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-earnings"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get-all-earnings
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-earnings"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:35 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:42 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:43 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:43 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:47 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:48 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:56 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 11:57 AM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 12:05 PM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 12:06 PM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMyOTksImV4cCI6MTc2MjM0MDg5OSwiaXNzIjoibm9vbm1hciJ9.P4QgvplHI75cy3qDcOjPOOwjMDA5PougbdmUiwyC_6g
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 12:07 PM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMxNTMsImV4cCI6MTc2MjM0MDc1MywiaXNzIjoibm9vbm1hciJ9.Qi9VHCKIajUyBrj0ENHXyVy7YqBouv8swRv99gcdVSM
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 12:09 PM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {"id":"get-all-upcommint-payouts"}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZWQyNzllZTNkNzBlZjZmMjgyZGEwNCIsImlzQWRtaW4iOmZhbHNlLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE3MzA3ODMxNTMsImV4cCI6MTc2MjM0MDc1MywiaXNzIjoibm9vbm1hciJ9.Qi9VHCKIajUyBrj0ENHXyVy7YqBouv8swRv99gcdVSM
+      Token = undefined
+      AT = exports.getOne (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:869:7)
+      Message = Could not fetch user's data
+      Time = 12:10 PM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts?page=1&limit=8&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8","language":"en"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 12:31 PM
+    
+    ----------------------------
+      URL = /all-payouts?page=1&limit=8
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:09 PM
+    
+    ----------------------------
+      URL = /all-payouts?page=1&limit=8
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:33 PM
+    
+    ----------------------------
+      URL = /get-all-upcommint-payouts
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 03:34 PM
+    
+    ----------------------------
+      URL = /all-payouts?page=1&language=en&start_date=05-11-2024&end_date=31-12-2024
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","language":"en","start_date":"05-11-2024","end_date":"31-12-2024"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 04:22 PM
+    
+    ----------------------------
+      URL = /all-payouts?page=1&limit=8
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8"}
+      Params = {}
+      Header = undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:14:7)
+      Message = Request Failed!
+      Time = 05:00 PM
+    

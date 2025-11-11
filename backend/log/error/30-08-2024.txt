@@ -1,0 +1,29 @@
+
+    ----------------------------
+      URL = /get-single-job-for-provider?id=66ab2719263ffaf70918ec2c&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"id":"66ab2719263ffaf70918ec2c","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 10:45 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTk3LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzI0MzA3MzI1fQ.abh2FIAFmwi20ZCIDA0LGZCIn5KhqnbT3v9WxFzZPLw
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 12:40 PM
+    

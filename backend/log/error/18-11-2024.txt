@@ -1,0 +1,71 @@
+
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-11-19&role=provider
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-19","role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzM1MiwiZXhwIjoxNzYzNDkwOTUyLCJpc3MiOiJub29ubWFyIn0.LtO7TNtV7ynPnxx0ajwSxl2xRrDqCfQq90j9_RjocjI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzM1MiwiZXhwIjoxNzYzNDkwOTUyLCJpc3MiOiJub29ubWFyIn0.LtO7TNtV7ynPnxx0ajwSxl2xRrDqCfQq90j9_RjocjI
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 06:06 PM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-11-19&role=provider
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-19","role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzM5OSwiZXhwIjoxNzYzNDkwOTk5LCJpc3MiOiJub29ubWFyIn0.3FAEAG67pX0qxepDsgwlRtLfm6wo4O4JxZr4l1YInjA
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzM5OSwiZXhwIjoxNzYzNDkwOTk5LCJpc3MiOiJub29ubWFyIn0.3FAEAG67pX0qxepDsgwlRtLfm6wo4O4JxZr4l1YInjA
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 06:07 PM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-11-19&role=provider
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-19","role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzQyMSwiZXhwIjoxNzYzNDkxMDIxLCJpc3MiOiJub29ubWFyIn0.MvtF0NPox5kexSEVbMbDwFXN046_P2M7PAOesyh2rGc
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzQyMSwiZXhwIjoxNzYzNDkxMDIxLCJpc3MiOiJub29ubWFyIn0.MvtF0NPox5kexSEVbMbDwFXN046_P2M7PAOesyh2rGc
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 06:07 PM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-11-19&role=provider
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-19","role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzQ1NiwiZXhwIjoxNzYzNDkxMDU2LCJpc3MiOiJub29ubWFyIn0.VD6Bh4fVByckLMBjVoYSYEIg3PWVXR5qimVl5qleovU
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzQ1NiwiZXhwIjoxNzYzNDkxMDU2LCJpc3MiOiJub29ubWFyIn0.VD6Bh4fVByckLMBjVoYSYEIg3PWVXR5qimVl5qleovU
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 06:07 PM
+    
+    ----------------------------
+      URL = /all?page=1&per_page=0&sortBy=createdAt&order=desc&isActive=&firstName=&lastName=&contact=&email=&dateFrom=1970-01-01&dateTo=2024-11-19&role=provider
+      Method = GET
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {}
+      Query = {"page":"1","per_page":"0","sortBy":"createdAt","order":"desc","isActive":"","firstName":"","lastName":"","contact":"","email":"","dateFrom":"1970-01-01","dateTo":"2024-11-19","role":"provider"}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzQ3MSwiZXhwIjoxNzYzNDkxMDcxLCJpc3MiOiJub29ubWFyIn0.aldj2jfn11nA_oW-UhVtrhuug5FsATahHEffixFzrLI
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczMTkzMzQ3MSwiZXhwIjoxNzYzNDkxMDcxLCJpc3MiOiJub29ubWFyIn0.aldj2jfn11nA_oW-UhVtrhuug5FsATahHEffixFzrLI
+      AT = exports.getAll (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:818:7)
+      Message = Could not fetch users.
+      Time = 06:09 PM
+    

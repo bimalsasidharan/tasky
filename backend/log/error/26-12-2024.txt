@@ -1,0 +1,71 @@
+
+    ----------------------------
+      URL = /profile
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjI2LCJpc0FkbWluIjpmYWxzZSwicm9sZSI6MSwiaWF0IjoxNzM0Njc5MTg4fQ.Q2iLQl5xZXeNBwdmCL5u2S7BXlmgE8NO9mqTMLjBD4E
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:65:7)
+      Message = Something went wrong #b. Please Login Again
+      Time = 11:06 AM
+    
+    ----------------------------
+      URL = /get-all-transaction?page=1&limit=8&language=en
+      Method = GET
+      userId = undefined
+      isAdmin = undefined
+      Body = {}
+      Query = {"page":"1","limit":"8","language":"en"}
+      Params = {}
+      Header = Bearer undefined
+      Token = undefined
+      AT = module.exports (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/middleware/authMiddleware.js:49:9)
+      Message = Something went wrong #a. Please Login Again
+      Time = 11:06 AM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"676a8221fd9b42876a0ab777","isProfilePicRemove":"false","lastName":"jones","firstName":"nicks","email":"nick@yopmail.com","contact":"1154545754","countryCode":"+1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNTIxMDc4OCwiZXhwIjoxNzY2NzY4Mzg4LCJpc3MiOiJub29ubWFyIn0.8knqysTvy-XuXxs9Udu0dejxHKE8cugOITvAjTydrdo
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNTIxMDc4OCwiZXhwIjoxNzY2NzY4Mzg4LCJpc3MiOiJub29ubWFyIn0.8knqysTvy-XuXxs9Udu0dejxHKE8cugOITvAjTydrdo
+      AT = exports.updateUserProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2861:9)
+      Message = Signing up failed #b
+      Time = 04:39 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"676a8221fd9b42876a0ab777","isProfilePicRemove":"false","lastName":"jones","firstName":"nicks","email":"nick@yopmail.com","contact":"1154545754","countryCode":"+1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNTIxMDc4OCwiZXhwIjoxNzY2NzY4Mzg4LCJpc3MiOiJub29ubWFyIn0.8knqysTvy-XuXxs9Udu0dejxHKE8cugOITvAjTydrdo
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNTIxMDc4OCwiZXhwIjoxNzY2NzY4Mzg4LCJpc3MiOiJub29ubWFyIn0.8knqysTvy-XuXxs9Udu0dejxHKE8cugOITvAjTydrdo
+      AT = exports.updateUserProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2861:9)
+      Message = Signing up failed #b
+      Time = 04:39 PM
+    
+    ----------------------------
+      URL = /profile
+      Method = PUT
+      userId = 61ee3f7e40e94959d6f913a4
+      isAdmin = true
+      Body = {"id":"676a8221fd9b42876a0ab777","isProfilePicRemove":"false","lastName":"jones","firstName":"nicks","email":"nick@yopmail.com","contact":"1154545754","countryCode":"+1"}
+      Query = {}
+      Params = {}
+      Header = Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNTIxMDc4OCwiZXhwIjoxNzY2NzY4Mzg4LCJpc3MiOiJub29ubWFyIn0.8knqysTvy-XuXxs9Udu0dejxHKE8cugOITvAjTydrdo
+      Token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjYxZWUzZjdlNDBlOTQ5NTlkNmY5MTNhNCIsImlzQWRtaW4iOnRydWUsImlhdCI6MTczNTIxMDc4OCwiZXhwIjoxNzY2NzY4Mzg4LCJpc3MiOiJub29ubWFyIn0.8knqysTvy-XuXxs9Udu0dejxHKE8cugOITvAjTydrdo
+      AT = exports.updateUserProfile (/home/tasky/web/tasky.dev.obdemo.com/public_html/backend/controllers/user.js:2862:9)
+      Message = Signing up failed #b
+      Time = 04:41 PM
+    
